@@ -1,0 +1,251 @@
+\section{1994}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(a_0 = 1994\) and \(a_{n+1} = a_n^2/(a_n + 1)\) for each
+		nonnegative integer \(n\). Prove that \(1994 - n\) is the greatest
+		integer less than or equal to \(a_n\), \(0 \le n \le 998\).
+
+		\hfill\emph{(United States)}
+
+	\selitem Let \(m\) and \(n\) be positive integers. The set
+		\(A = \{a_1, a_2, \ldots, a_m\}\) is a subset of
+		\(\{1, 2, \ldots, n\}\). Whenever \(a_i + a_j \le n\),
+		\(1 \le i \le j \le m\), \(a_i + a_j\) also belongs to \(A\). Prove that
+		\[
+			\frac{a_1 + a_2 + \dots + a_m}{m} \ge \frac{n + 1}{2}.
+		\]
+
+		\hfill\emph{(France)}
+
+	\selitem Let \(S\) be the set of real numbers greater than \(-1\). Find all
+		functions \(f\colon S \to S\) such that
+		\[
+			f(x + f(y) + xf(y)) = y + f(x) + yf(x)
+			\qquad \text{for all } x \text{ and } y \text{ in } S,
+		\]
+		and \(f(x)/x\) is strictly increasing for \(-1 < x < 0\) and for
+		\(0 < x\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(\mathbb{R}\) denote the set of all real numbers and
+		\(\mathbb{R}^+\) the subset of all positive ones. Let \(\alpha\) and
+		\(\beta\) be given elements in \(\mathbb{R}\), not necessarily distinct.
+		Find all functions \(f\colon \mathbb{R}^+ \to \mathbb{R}\) such that
+		\[
+			f(x)f(y) = y^\alpha f\left(\frac{x}{2}\right)
+			+ x^\beta f\left(\frac{y}{2}\right) \qquad \text{for all } x
+			\text{ and } y \text{ in } \mathbb{R}^+.
+		\]
+
+		\hfill\emph{(Mongolia)}
+
+	\item Let \(f(x) = (x^2 + 1)/(2x)\) for \(x \ne 0\). Define
+		\(f^{(0)}(x) = x\) and \(f^{(n)}(x) = f(f^{(n-1)}(x))\) for all positive
+		integers \(n\) and \(x \ne 0\). Prove that for all nonnegative integers
+		\(n\) and \(x \ne -1, 0\), or \(1\),
+		\[
+			\frac{f^{(n)}(x)}{f^{(n+1)}(x)} = 1 +
+			\frac{1}{f\left(\left(\frac{x + 1}{x - 1}\right)^{2^n}\right)}.
+		\]
+
+		\hfill\emph{(Poland)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item On a \(5 \times 5\) board, two players alternately mark numbers on
+		empty cells. The first player always marks \(1\)'s, the second \(0\)'s.
+		One number is marked per turn, until the board is filled. For each of
+		the nine \(3 \times 3\) squares the sum of the nine numbers on its cells
+		is computed. Denote by \(A\) the maximum of these sums. How large can
+		the first player make \(A\), regardless of the responses of the second
+		player?
+
+		\hfill\emph{(Ukraine)}
+
+	\item In a certain city, age is reckoned in terms of real numbers rather
+		than integers. Every two citizens \(x\) and \(x'\) either know each
+		other or do not know each other. Moreover, if they do not, then there
+		exists a chain of citizens \(x = x_0\), \(x_1\), \dots, \(x_n = x'\) for
+		some integer \(n \ge 2\) such that \(x_{i-1}\) and \(x_i\) know each
+		other. In a census, all male citizens declare their ages, and there is
+		at least one male citizen. Each female citizen provides only the
+		information that her age is the average of the ages of all the citizens
+		she knows. Prove that this is enough to determine uniquely the ages of
+		all the female citizens.
+
+		\hfill\emph{(Colombia)}
+
+	\item Peter has three accounts in a bank, each with an integral number of
+		dollars. He is only allowed to transfer money from one account to
+		another so that the amount of money in the latter is doubled.
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that Peter can always transfer all his money into two
+				accounts.
+			\item Can Peter always transfer all his money into one account?
+		\end{enumerate}
+
+		\hfill\emph{(Macedonia)}
+
+	\item There are \(n + 1\) fixed positions in a row, labeled \(0\) to \(n\)
+		in increasing order from right to left. Cards numbered \(0\) to \(n\)
+		are shuffled and dealt, one in each position. The object of the game is
+		to have card \(i\) in the \(i\)th position for \(0 \le i \le n\). If
+		this has not been achieved, the following move is executed. Determine
+		the smallest \(k\) such that the \(k\)th position is occupied by a card
+		\(l > k\). Remove this card, slide all cards from the \((k + 1)\)st to
+		the \(l\)th position one place to the right, and replace the card \(l\)
+		in the \(l\)th position.
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that the game lasts at most \(2^n - 1\) moves.
+			\item Prove that there exists a unique initial configuration for
+				which the game lasts exactly \(2^n - 1\) moves.
+		\end{enumerate}
+
+		\hfill\emph{(Estonia)}
+
+	\item At a round table are \(1994\) girls, playing a game with a deck of
+		\(n\) cards. Initially, one girl holds all the cards. In each turn, if
+		at least one girl holds at least two cards, one of these girls must pass
+		a card to each of her two neighbors. The game ends when and only when
+		each girl is holding at most one card.
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that if \(n \ge 1994\), then the game cannot end.
+			\item Prove that if \(n < 1994\), then the game must end.
+		\end{enumerate}
+
+		\hfill\emph{(Sweden)}
+
+	\item On an infinite square grid, two players alternately mark symbols on
+		empty cells. The first player always marks \(X\)'s, the second \(O\)'s.
+		One symbol is marked per turn. The first player wins if there are \(11\)
+		consecutive \(X\)'s in a row, column, or diagonal. Prove that the second
+		player can prevent the first from winning.
+
+		\hfill\emph{(Finland)}
+
+	\item Prove that for any integer \(n \ge 2\), there exists a set of
+		\(2^{n-1}\) points in the plane such that no \(3\) lie on a line and no
+		\(2n\) are the vertices of a convex \(2n\)-gon.
+
+		\hfill\emph{(Brazil)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item A semicircle \(\Gamma\) is drawn on one side of a straight line \(l\).
+		\(C\) and \(D\) are points on \(\Gamma\). The tangents to \(\Gamma\) at
+		\(C\) and \(D\) meet \(l\) at \(B\) and \(A\) respectively, with the
+		center of the semicircle between them. Let \(E\) be the point of
+		intersection of \(AC\) and \(BD\), and \(F\) the point on \(l\) such
+		that \(EF\) is perpendicular to \(l\). Prove that \(EF\) bisects
+		\(\angle CFD\).
+
+		\hfill\emph{(France)}
+
+	\item \(ABCD\) is a quadrilateral with \(BC\) parallel to \(AD\). \(M\) is
+		the midpoint of \(CD\), \(P\) that of \(MA\) and \(Q\) that of \(MB\).
+		The lines \(DP\) and \(CQ\) meet at \(N\). Prove that \(N\) is not
+		outside triangle \(ABM\).\footnote{This problem is false. However, it is
+		true if ``not outside \(ABM\)'' is replaced by ``not outside
+		\(ABCD\)''.}
+
+		\hfill\emph{(Ukraine)}
+
+	\item A circle \(\omega\) is tangent to two parallel lines \(l_1\) and
+		\(l_2\). A second circle \(\omega_1\) is tangent to \(l_1\) at \(A\) and
+		to \(\omega\) externally at \(C\). A third circle \(\omega_2\) is
+		tangent to \(l_2\) at \(B\), to \(\omega\) externally at \(D\), and to
+		\(\omega_1\) externally at \(E\). \(AD\) intersects \(BC\) at \(Q\).
+		Prove that \(Q\) is the circumcenter of triangle \(CDE\).
+
+		\hfill\emph{(Russia)}
+
+	\selitem \(N\) is an arbitrary point on the bisector of \(\angle BAC\).
+		\(P\) and \(O\) are points on the lines \(AB\) and \(AN\), respectively,
+		such that \(\angle ANP = 90^\circ = \angle APO\). \(Q\) is an arbitrary
+		point on \(NP\), and an arbitrary line through \(Q\) meets the lines
+		\(AB\) and \(AC\) at \(E\) and \(F\) respectively. Prove that
+		\(\angle OQE = 90^\circ\) if and only if \(QE = QF\).
+
+		\hfill\emph{(Australia and Armenia)}
+
+	\item A line \(l\) does not meet a circle \(\omega\) with center \(O\).
+		\(E\) is the point on \(l\) such that \(OE\) is perpendicular to \(l\).
+		\(M\) is any point on \(l\) other than \(E\). The tangents from \(M\) to
+		\(\omega\) touch it at \(A\) and \(B\). \(C\) is the point on \(MA\)
+		such that \(EC\) is perpendicular to \(MA\). \(D\) is the point on
+		\(MB\) such that \(ED\) is perpendicular to \(MB\). The line \(CD\) cuts
+		\(OE\) at \(F\). Prove that the location of \(F\) is independent of that
+		of \(M\).
+
+		\hfill\emph{(Cyprus)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item \(M\) is a subset of \(\{1, 2, 3, \ldots, 15\}\) such that the product
+		of any three distinct elements of \(M\) is not a square. Determine the
+		maximum number of elements in \(M\).
+
+		\hfill\emph{(Bulgaria)}
+
+	\selitem Determine all pairs \((m, n)\) of positive integers such that
+		\((n^3 + 1)/(mn - 1)\) is an integer.
+
+		\hfill\emph{(Australia)}
+
+	\selitem Find a set \(A\) of positive integers such that for any infinite
+		set \(P\) of prime numbers, there exist positive integers \(m \in A\)
+		and \(n \notin A\), both the product of the same number of distinct
+		elements of \(P\).
+
+		\hfill\emph{(Finland)}
+
+	\item For any positive integer \(x_0\), three sequences \(\{x_n\}\),
+		\(\{y_n\}\), and \(\{z_n\}\) are defined as follows:
+		\begin{enumerate}[label=(\roman*)]
+			\item \(y_0 = 4\) and \(z_0 = 1\);
+			\item if \(x_n\) is even for \(n \ge 0\), \(x_{n+1} = x_n/2\),
+				\(y_{n+1} = 2y_n\), and \(z_{n+1} = z_n\);
+			\item if \(x_n\) is odd for \(n \ge 0\),
+				\(x_{n+1} = x_n - y_n/2 - z_n\), \(y_{n+1} = y_n\), and
+				\(z_{n+1} = y_n + z_n\).
+		\end{enumerate}
+		The integer \(x_0\) is said to be \emph{good} if \(x_n = 0\) for some
+		\(n \ge 1\). Find the number of good integers less than or equal to
+		\(1994\).
+
+		\hfill\emph{(France)}
+
+	\selitem For any positive integer \(k\), \(A_k\) is the subset of
+		\(\{k + 1, k + 2, \ldots, 2k\}\) consisting of all elements whose digits
+		in base \(2\) contain exactly three \(1\)'s. Let \(f(k)\) denote the
+		number of elements in \(A_k\).
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that for any positive integer \(m\), \(f(k) = m\) has at
+				least one solution.
+			\item Determine all positive integers \(m\) for which \(f(k) = m\)
+				has a unique solution.
+		\end{enumerate}
+
+		\hfill\emph{(Romania)}
+
+	\item Let \(x_1\) and \(x_2\) be relatively prime positive integers. For
+		\(n \ge 2\), define \(x_{n+1} = x_nx_{n-1} + 1\).
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that for every \(i > 1\), there exists \(j > i\) such
+				that \(x_i^i\) divides \(x_j^j\).
+			\item Is it true that \(x_1\) must divide \(x_j^j\) for some
+				\(j > 1\)?
+		\end{enumerate}
+
+		\hfill\emph{(Latvia)}
+
+	\item A \emph{wobbly} number is a positive integer whose digits in base
+		\(10\) are alternately nonzero and zero, the units digit being nonzero.
+		Determine all positive integers that do not divide any wobbly number.
+
+		\hfill\emph{(United Kingdom)}
+\end{enumerate}

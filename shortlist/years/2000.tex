@@ -1,0 +1,299 @@
+\section{2000}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem Let \(a\), \(b\), \(c\) be positive real numbers with product
+		\(1\). Prove that
+		\[
+			\left(a - 1 + \frac{1}{b}\right)\left(b - 1
+			+ \frac{1}{c}\right)\left(c - 1 + \frac{1}{a}\right) \le 1.
+		\]
+
+		\hfill\emph{(United States)}
+
+	\item Let \(a\), \(b\), \(c\) be positive integers satisfying the conditions
+		\(b > 2a\) and \(c > 2b\). Show that there exists a real number \(t\)
+		with the property that all the three numbers \(ta\), \(tb\), \(tc\) have
+		their fractional parts lying in the interval \((1/3, 2/3]\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Find all pairs of functions \(f\colon \mathbb{R} \to \mathbb{R}\),
+		\(g\colon \mathbb{R} \to \mathbb{R}\) such that
+		\[
+			f(x + g(y)) = xf(y) - yf(x) + g(x) \qquad \text{for all } x, y \in
+			\mathbb{R}.
+		\]
+
+		\hfill\emph{(Belarus)}
+
+	\item The function \(F\) is defined on the set of nonnegative integers and
+		takes nonnegative integer values satisfying the following conditions:
+		For every \(n \ge 0\),
+		\begin{enumerate}[label=(\roman*)]
+			\item \(F(4n) = F(2n) + F(n)\);
+			\item \(F(4n + 2) = F(4n) + 1\);
+			\item \(F(2n + 1) = F(2n) + 1\).
+		\end{enumerate}
+		Prove that for each positive integer \(m\), the number of integers \(n\)
+		with \(0 \le n < 2^m\) and \(F(4n) = F(3n)\) is \(F(2^{m+1})\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\selitem Let \(n \ge 2\) be a positive integer and \(\lambda\) a positive
+		real number. Initially there are \(n\) fleas on a horizontal line, not
+		all at the same point. We define a move of choosing two fleas at some
+		points \(A\) and \(B\), with \(A\) to the left of \(B\), and letting the
+		flea from \(A\) jump over the flea from \(B\) to the point \(C\) such
+		that \(BC/AB = \lambda\).
+
+		Determine all values of \(\lambda\) such that for any point \(M\) on the
+		line and for any initial position of the \(n\) fleas, there exists a
+		sequence of moves that will take them all to a position right of \(M\).
+
+		\hfill\emph{(Belarus)}
+
+	\item A nonempty set \(A\) of real numbers is called a \(B_3\)-set if the
+		conditions \(a_1, a_2, a_3, a_4, a_5, a_6 \in A\) and
+		\(a_1 + a_2 + a_3 = a_4 + a_5 + a_6\) imply that the sequences
+		\((a_1, a_2, a_3)\) and \((a_4, a_5, a_6)\) are identical up to a
+		permutation. Let \(A = \{a_0 = 0 < a_1 < a_2 < \cdots\}\),
+		\(B = \{b_0 = 0 < b_1 < b_2 < \cdots\}\) be infinite sequences of real
+		numbers with \(D(A) = D(B)\), where, for a set \(X\) of real numbers,
+		\(D(X)\) denotes the difference set
+		\(\{\lvert x - y \rvert \mid x, y \in X\}\). Prove that if \(A\) is a
+		\(B_3\)-set, then \(A = B\).
+
+		\hfill\emph{(Ireland)}
+
+	\item For a polynomial \(P\) of degree \(2000\) with distinct real
+		coefficients let \(M(P)\) be the set of all polynomials that can be
+		produced from \(P\) by permutation of its coefficients. A polynomial
+		\(P\) will be called \(n\)-independent if \(P(n) = 0\) and we can get
+		from any \(Q\) in \(M(P)\) a polynomial \(Q_1\) such that \(Q_1(n) = 0\)
+		by interchanging at most one pair of coefficients of \(Q\). Find all
+		integers \(n\) for which \(n\)-independent polynomials exist.
+
+		\hfill\emph{(Russia)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem A magician has one hundred cards numbered \(1\) to \(100\). He puts
+		them into three boxes, a red one, a white one, and a blue one, so that
+		each box contains at least one card. A member of the audience draws two
+		cards from two different boxes and announces the sum of numbers on those
+		cards. Given this information, the magician locates the box from which
+		no card has been drawn. How many ways are there to put the cards in the
+		three boxes so that the trick works?
+
+		\hfill\emph{(Hungary)}
+
+	\item A brick staircase with three steps of width \(2\) is made of twelve
+		unit cubes. Determine all integers \(n\) for which it is possible to
+		build a cube of side \(n\) using such bricks.
+		\begin{center}
+			\begin{tikzpicture}[x=1.2pt, y=1.2pt]
+				\draw[line width=0.85pt] (6.36, 15.56) -- (19.44, 8.12);
+				\draw[line width=0.85pt] (6.36, 15.56) -- (6.36, 24.68);
+				\draw[line width=0.85pt] (6.36, 24.68) -- (19.44, 17.24);
+				\draw[line width=0.85pt] (19.44, 17.24) -- (19.44, 8.12);
+				\draw[line width=0.85pt] (19.44, 8.12) -- (40.68, 19.28);
+				\draw[line width=0.85pt] (40.68, 19.28) -- (40.68, 46.52);
+				\draw[line width=0.85pt] (19.44, 17.24) -- (26.52, 20.96);
+				\draw[line width=0.85pt] (26.52, 30.08) -- (33.6, 33.68);
+				\draw[line width=0.85pt] (26.52, 20.96) -- (26.52, 30.08);
+				\draw[line width=0.85pt] (33.6, 33.68) -- (33.6, 42.8);
+				\draw[line width=0.85pt] (33.6, 42.8) -- (40.68, 46.52);
+				\draw[line width=0.85pt] (6.36, 24.68) -- (13.44, 28.28);
+				\draw[line width=0.85pt] (13.44, 28.28) -- (13.44, 37.4);
+				\draw[line width=0.85pt] (13.44, 28.28) -- (26.52, 20.96);
+				\draw[line width=0.85pt] (26.52, 30.08) -- (13.44, 37.4);
+				\draw[line width=0.85pt] (13.44, 37.4) -- (20.52, 41.12);
+				\draw[line width=0.85pt] (20.52, 41.12) -- (20.52, 50.12);
+				\draw[line width=0.85pt] (20.52, 50.12) -- (27.6, 53.84);
+				\draw[line width=0.85pt] (33.6, 33.68) -- (20.52, 41.12);
+				\draw[line width=0.85pt] (33.6, 42.8) -- (20.52, 50.12);
+				\draw[line width=0.85pt] (40.68, 46.52) -- (27.6, 53.84);
+				\draw[line width=0.46pt] (12.96, 11.84) -- (12.96, 16.16);
+				\draw[line width=0.46pt] (12.96, 18.32) -- (12.96, 20.96);
+				\draw[line width=0.46pt] (12.96, 20.96) -- (16.68, 22.88);
+				\draw[line width=0.46pt] (18.6, 23.96) -- (20.04, 24.68);
+				\draw[line width=0.46pt] (20.04, 24.68) -- (20.04, 28.88);
+				\draw[line width=0.46pt] (20.04, 31.04) -- (20.04, 33.68);
+				\draw[line width=0.46pt] (20.04, 33.68) -- (23.76, 35.72);
+				\draw[line width=0.46pt] (25.68, 36.68) -- (27.12, 37.4);
+				\draw[line width=0.46pt] (27.12, 37.4) -- (27.12, 41.6);
+				\draw[line width=0.46pt] (27.12, 43.76) -- (27.12, 46.52);
+				\draw[line width=0.46pt] (27.12, 46.52) -- (30.84, 48.44);
+				\draw[line width=0.46pt] (32.76, 49.4) -- (34.2, 50.12);
+				\draw[line width=0.46pt] (33.6, 33.68) -- (37.32, 35.72);
+				\draw[line width=0.46pt] (39.24, 36.68) -- (40.68, 37.4);
+				\draw[line width=0.46pt] (33.6, 33.68) -- (33.6, 29.48);
+				\draw[line width=0.46pt] (33.6, 27.32) -- (33.6, 23.12);
+				\draw[line width=0.46pt] (33.6, 20.96) -- (33.6, 16.76);
+				\draw[line width=0.46pt] (26.52, 20.96) -- (30.24, 22.88);
+				\draw[line width=0.46pt] (32.16, 23.96) -- (36, 25.88);
+				\draw[line width=0.46pt] (37.8, 26.84) -- (40.68, 28.28);
+				\draw[line width=0.46pt] (26.52, 20.96) -- (26.52, 16.76);
+				\draw[line width=0.46pt] (26.52, 14.6) -- (26.52, 11.84);
+			\end{tikzpicture}
+		\end{center}
+
+		\hfill\emph{(Italy)}
+
+	\item Let \(n \ge 4\) be a fixed positive integer. Given a set
+		\(S = \{P_1, P_2, \ldots, P_n\}\) of points in the plane such that no
+		three are collinear and no four concyclic, let \(a_t\),
+		\(1 \le t \le n\), be the number of circles \(P_iP_jP_k\) that contain
+		\(P_t\) in their interior, and let
+		\[
+			m(S) = a_1 + a_2 + \dots + a_n.
+		\]
+		Prove that there exists a positive integer \(f(n)\), depending only on
+		\(n\), such that the points of \(S\) are the vertices of a convex
+		polygon if and only if \(m(S) = f(n)\).
+
+		\hfill\emph{(Colombia)}
+
+	\item Let \(n\) and \(k\) be positive integers such that
+		\(n/2 < k \le 2n/3\). Find the least number \(m\) for which it is
+		possible to place \(m\) pawns on \(m\) squares of an \(n \times n\)
+		chessboard so that no column or row contains a block of \(k\) adjacent
+		unoccupied squares.
+
+		\hfill\emph{(Czech Republic)}
+
+	\item In the plane we have \(n\) rectangles with parallel sides. The sides
+		of distinct rectangles lie on distinct lines. The boundaries of the
+		rectangles cut the plane into connected regions. A region is \emph{nice}
+		if it has at least one of the vertices of the \(n\) rectangles on its
+		boundary. Prove that the sum of the numbers of the vertices of all nice
+		regions is less than \(40n\). (There can be nonconvex regions as well as
+		regions with more than one boundary curve.)
+
+		\hfill\emph{(Russia)}
+
+	\item Let \(p\) and \(q\) be relatively prime positive integers. A subset
+		\(S\) of \(\{0, 1, 2, \ldots\}\) is called \emph{ideal} if \(0 \in S\)
+		and for each element \(n \in S\), the integers \(n + p\) and \(n + q\)
+		belong to \(S\). Determine the number of ideal subsets of
+		\(\{0, 1, 2, \ldots\}\).
+
+		\hfill\emph{(France)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item In the plane we are given two circles intersecting at \(X\) and \(Y\).
+		Prove that there exist four points \(A\), \(B\), \(C\), \(D\) with the
+		following property:
+
+		For every circle touching the two given circles at \(A\) and \(B\), and
+		meeting the line \(XY\) at \(C\) and \(D\), each of the lines \(AC\),
+		\(AD\), \(BC\), \(BD\) passes through one of these points.
+
+		\hfill\emph{(Netherlands)}
+
+	\selitem Two circles \(G_1\) and \(G_2\) intersect at \(M\) and \(N\). Let
+		\(AB\) be the line tangent to these circles at \(A\) and \(B\),
+		respectively, such that \(M\) lies closer to \(AB\) than \(N\). Let
+		\(CD\) be the line parallel to \(AB\) and passing through \(M\), with
+		\(C\) on \(G_1\) and \(D\) on \(G_2\). Lines \(AC\) and \(BD\) meet at
+		\(E\); lines \(AN\) and \(CD\) meet at \(P\); lines \(BN\) and \(CD\)
+		meet at \(Q\). Show that \(EP = EQ\).
+
+		\hfill\emph{(Russia)}
+
+	\item Let \(O\) be the circumcenter and \(H\) the orthocenter of an acute
+		triangle \(ABC\). Show that there exist points \(D\), \(E\), and \(F\)
+		on sides \(BC\), \(CA\), and \(AB\) respectively such that
+		\(OD + DH = OE + EH = OF + FH\) and the lines \(AD\), \(BE\), and \(CF\)
+		are concurrent.
+
+		\hfill\emph{(India)}
+
+	\item Let \(A_1A_2\ldots A_n\) be a convex polygon, \(n \ge 4\). Prove that
+		\(A_1A_2\ldots A_n\) is cyclic if and only if to each vertex \(A_j\) one
+		can assign a pair \((b_j, c_j)\) of real numbers,
+		\(j = 1, 2, \ldots, n\), such that
+		\[
+			A_iA_j = b_jc_i - b_ic_j \qquad \text{for all } i, j \text{ with } 1
+			\le i \le j \le n.
+		\]
+
+		\hfill\emph{(Russia)}
+
+	\item The tangents at \(B\) and \(A\) to the circumcircle of an acute-angled
+		triangle \(ABC\) meet the tangent at \(C\) at \(T\) and \(U\)
+		respectively. \(AT\) meets \(BC\) at \(P\), and \(Q\) is the midpoint of
+		\(AP\); \(BU\) meets \(CA\) at \(R\), and \(S\) is the midpoint of
+		\(BR\). Prove that \(\angle ABQ = \angle BAS\). Determine, in terms of
+		ratios of side lengths, the triangles for which this angle is a maximum.
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(ABCD\) be a convex quadrilateral with \(AB\) not parallel to
+		\(CD\), let \(X\) be a point inside \(ABCD\) such that
+		\(\angle ADX = \angle BCX < 90^\circ\) and
+		\(\angle DAX = \angle CBX < 90^\circ\). If \(Y\) is the point of
+		intersection of the perpendicular bisectors of \(AB\) and \(CD\), prove
+		that \(\angle AYB = 2\angle ADX\).
+
+		\hfill\emph{(Argentina)}
+
+	\item Ten gangsters are standing on a flat surface, and the distances
+		between them are all distinct. At twelve o'clock, when the church bells
+		start chiming, each of them fatally shoots the one among the other nine
+		gangsters who is the nearest. At least how many gangsters will be
+		killed?
+
+		\hfill\emph{(Iran)}
+
+	\selitem \(A_1A_2A_3\) is an acute-angled triangle. The foot of the altitude
+		from \(A_i\) is \(K_i\), and the incircle touches the side opposite
+		\(A_i\) at \(L_i\). The line \(K_1K_2\) is reflected in the line
+		\(L_1L_2\). Similarly, the line \(K_2K_3\) is reflected in \(L_2L_3\),
+		and \(K_3K_1\) is reflected in \(L_3L_1\). Show that the three new lines
+		form a triangle with vertices on the incircle.
+
+		\hfill\emph{(Russia)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Determine all positive integers \(n \ge 2\) that satisfy the following
+		condition: For all integers \(a\), \(b\) relatively prime to \(n\),
+		\[
+			a \equiv b \pmod{n} \qquad \text{if and only if} \qquad ab
+			\equiv 1 \pmod{n}.
+		\]
+
+		\hfill\emph{(Japan)}
+
+	\item For a positive integer \(n\), let \(d(n)\) be the number of all
+		positive divisors of \(n\). Find all positive integers \(n\) such that
+		\(d(n)^3 = 4n\).
+
+		\hfill\emph{(France)}
+
+	\selitem Does there exist a positive integer \(n\) such that \(n\) has
+		exactly \(2000\) prime divisors and \(2^n + 1\) is divisible by \(n\)?
+
+		\hfill\emph{(Russia)}
+
+	\item Determine all triples of positive integers \((a, m, n)\) such that
+		\(a^m + 1\) divides \((a + 1)^n\).
+
+		\hfill\emph{(Brazil)}
+
+	\item Prove that there exist infinitely many positive integers \(n\) such
+		that \(p = nr\), where \(p\) and \(r\) are respectively the
+		semiperimeter and the inradius of a triangle with integer side lengths.
+
+		\hfill\emph{(Bulgaria)}
+
+	\item Show that the set of positive integers that cannot be represented as a
+		sum of distinct perfect squares is finite.
+
+		\hfill\emph{(Romania)}
+\end{enumerate}

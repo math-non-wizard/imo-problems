@@ -1,0 +1,321 @@
+\section{1999}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem Let \(n \ge 2\) be a fixed integer. Find the least constant \(C\)
+		such that the inequality
+		\[
+			\sum_{i<j} x_ix_j(x_i^2 + x_j^2) \le C\left(\sum_i x_i\right)^4
+		\]
+		holds for every \(x_1, \ldots, x_n \ge 0\) (the sum on the left consists
+		of \(\binom{n}{2}\) summands). For this constant \(C\), characterize the
+		instances of equality.
+
+		\hfill\emph{(Poland)}
+
+	\item The numbers from \(1\) to \(n^2\) are randomly arranged in the cells
+		of an \(n \times n\) square (\(n \ge 2\)). For any pair of numbers
+		situated in the same row or in the same column, the ratio of the greater
+		number to the smaller one is calculated.
+
+		Let us call the \emph{characteristic} of the arrangement the smallest of
+		these \(n^2(n - 1)\) fractions. What is the highest possible value of
+		the characteristic?
+
+		\hfill\emph{(Russia)}
+
+	\item A game is played by \(n\) girls (\(n \ge 2\)), everybody having a
+		ball. Each of the \(\binom{n}{2}\) pairs of players, in an arbitrary
+		order, exchange the balls they have at that moment. The game is called
+		\emph{nice} if at the end nobody has her own ball, and it is called
+		\emph{tiresome} if at the end everybody has her initial ball. Determine
+		the values of \(n\) for which there exists a nice game and those for
+		which there exists a tiresome game.
+
+		\hfill\emph{(Finland)}
+
+	\item Prove that the set of positive integers cannot be partitioned into
+		three nonempty subsets such that for any two integers \(x\), \(y\) taken
+		from two different subsets, the number \(x^2 - xy + y^2\) belongs to the
+		third subset.
+
+		\hfill\emph{(Belarus)}
+
+	\selitem Find all the functions \(f\colon \mathbb{R} \to \mathbb{R}\) that
+		satisfy
+		\[
+			f(x - f(y)) = f(f(y)) + xf(y) + f(x) - 1
+		\]
+		for all \(x, y \in \mathbb{R}\).
+
+		\hfill\emph{(Japan)}
+
+	\item For \(n \ge 3\) and \(a_1 \le a_2 \le \dots \le a_n\) given real
+		numbers we have the following instructions:
+		\begin{enumerate}[label=(\arabic*)]
+			\item place the numbers in some order in a circle;
+			\item delete one of the numbers from the circle;
+			\item if just two numbers are remaining in the circle, let \(S\) be
+				the sum of these two numbers. Otherwise, if there are more than
+				two numbers in the circle, replace
+				\((x_1, x_2, x_3, \ldots, x_{p-1}, x_p)\) with
+				\((x_1 + x_2, x_2 + x_3, \ldots, x_{p-1} + x_p, x_p + x_1)\).
+				Afterwards, start again with step (2).
+		\end{enumerate}
+		Show that the largest sum \(S\) that can result in this way is given by
+		the formula
+		\[
+			S_{\max}
+			= \sum_{k=2}^n \binom{n - 2}{\left[\frac{k}{2}\right] - 1}a_k.
+		\]
+
+		\hfill\emph{(Sweden)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(n \ge 1\) be an integer. A \emph{path} from \((0, 0)\) to
+		\((n, n)\) in the \(xy\) plane is a chain of consecutive unit moves
+		either to the right (move denoted by \(E\)) or upwards (move denoted by
+		\(N\)), all the moves being made inside the half-plane \(x \ge y\). A
+		\emph{step} in a path is the occurrence of two consecutive moves of the
+		form \(EN\).
+
+		Show that the number of paths from \((0, 0)\) to \((n, n)\) that contain
+		exactly \(s\) steps (\(n \ge s \ge 1\)) is
+		\[
+			\frac{1}{s}\binom{n - 1}{s - 1}\binom{n}{s - 1}.
+		\]
+
+		\hfill\emph{(India)}
+
+	\item
+		\begin{enumerate}[label=(\alph*)]
+			\item If a \(5 \times n\) rectangle can be tiled using \(n\) pieces
+				like those shown in the diagram, prove that \(n\) is even.
+				\begin{center}
+					\begin{tikzpicture}[x=1.2pt, y=1.2pt, line width=0.48pt]
+						\draw (4.08, 4) -- (33, 4);
+						\draw (61.32, 4) -- (90.24, 4);
+						\draw (4.08, 16.3) -- (33, 16.3);
+						\draw (61.32, 16.3) -- (90.24, 16.3);
+						\draw (4.08, 28.3) -- (23.4, 28.3);
+						\draw (70.92, 28.3) -- (90.24, 28.3);
+						\draw (4.1, 4.17) -- (4.1, 16.17);
+						\draw (4.1, 16.53) -- (4.1, 28.53);
+						\draw (13.8, 4.17) -- (13.8, 16.17);
+						\draw (13.8, 16.53) -- (13.8, 28.53);
+						\draw (23.4, 4.17) -- (23.4, 16.17);
+						\draw (23.4, 16.53) -- (23.4, 28.53);
+						\draw (33, 4.17) -- (33, 16.17);
+						\draw (61.3, 4.17) -- (61.3, 16.17);
+						\draw (71, 4.17) -- (71, 16.17);
+						\draw (71, 16.53) -- (71, 28.53);
+						\draw (80.6, 4.17) -- (80.6, 16.17);
+						\draw (80.6, 16.53) -- (80.6, 28.53);
+						\draw (90.2, 4.17) -- (90.2, 16.17);
+						\draw (90.2, 16.53) -- (90.2, 28.53);
+					\end{tikzpicture}
+				\end{center}
+			\item Show that there are more than \(2 \cdot 3^{k-1}\) ways to tile
+				a fixed \(5 \times 2k\) rectangle (\(k \ge 3\)) with \(2k\)
+				pieces. (Symmetric constructions are considered to be
+				different.)
+		\end{enumerate}
+
+		\hfill\emph{(Canada)}
+
+	\item A biologist watches a chameleon. The chameleon catches flies and rests
+		after each catch. The biologist notices that:
+		\begin{enumerate}[label=(\roman*)]
+			\item the first fly is caught after a resting period of one minute;
+			\item the resting period before catching the \(2m\)th fly is the
+				same as the resting period before catching the \(m\)th fly and
+				one minute shorter than the resting period before catching the
+				\((2m + 1)\)th fly;
+			\item when the chameleon stops resting, he catches a fly instantly.
+		\end{enumerate}
+		\begin{enumerate}[label=(\alph*)]
+			\item How many flies were caught by the chameleon before his first
+				resting period of \(9\) minutes?
+			\item After how many minutes will the chameleon catch his \(98\)th
+				fly?
+			\item How many flies were caught by the chameleon after \(1999\)
+				minutes passed?
+		\end{enumerate}
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(A\) be a set of \(N\) residues \((\bmod N^2)\). Prove that there
+		exists a set \(B\) of \(N\) residues \((\bmod N^2)\) such that the set
+		\(A + B = \{a + b \mid a \in A, b \in B\}\) contains at least half of
+		all residues \((\bmod N^2)\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\selitem Let \(n\) be an even positive integer. We say that two different
+		cells of an \(n \times n\) board are \emph{neighboring} if they have a
+		common side. Find the minimal number of cells on the \(n \times n\)
+		board that must be marked so that every cell (marked or not marked) has
+		a marked neighboring cell.
+
+		\hfill\emph{(Belarus)}
+
+	\item Suppose that every integer has been given one of the colors red, blue,
+		green, yellow. Let \(x\) and \(y\) be odd integers such that
+		\(\lvert x \rvert \ne \lvert y \rvert\). Show that there are two
+		integers of the same color whose difference has one of the following
+		values: \(x\), \(y\), \(x + y\), \(x - y\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(p > 3\) be a prime number. For each nonempty subset \(T\) of
+		\(\{0, 1, 2, 3, \ldots, p - 1\}\) let \(E(T)\) be the set of all
+		\((p - 1)\)-tuples \((x_1, \ldots, x_{p-1})\), where each \(x_i \in T\)
+		and \(x_1 + 2x_2 + \dots + (p - 1)x_{p-1}\) is divisible by \(p\) and
+		let \(\lvert E(T) \rvert\) denote the number of elements in \(E(T)\).
+
+		Prove that
+		\[
+			\lvert E(\{0, 1, 3\}) \rvert \ge \lvert E(\{0, 1, 2\}) \rvert,
+		\]
+		with equality if and only if \(p = 5\).
+
+		\hfill\emph{(Ireland)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(ABC\) be a triangle and \(M\) an interior point. Prove that
+		\[
+			\min\{MA, MB, MC\} + MA + MB + MC < AB + AC + BC.
+		\]
+
+		\hfill\emph{(Armenia)}
+
+	\item A circle is called a \emph{separator} for a set of five points in a
+		plane if it passes through three of these points, it contains a fourth
+		point in its interior, and the fifth point is outside the circle.
+
+		Prove that every set of five points such that no three are collinear and
+		no four are concyclic has exactly four separators.
+
+		\hfill\emph{(Japan)}
+
+	\selitem A set \(S\) of points in space will be called \emph{completely
+		symmetric} if it has at least three elements and satisfies the following
+		condition: For every two distinct points \(A\), \(B\) from \(S\) the
+		perpendicular bisector of the segment \(AB\) is an axis of symmetry for
+		\(S\).
+
+		Prove that if a completely symmetric set is finite, then it consists of
+		the vertices of either a regular polygon, a regular tetrahedron, or a
+		regular octahedron.
+
+		\hfill\emph{(Estonia)}
+
+	\item For a triangle \(T = ABC\) we take the point \(X\) on the side
+		\((AB)\) such that \(AX/XB = 4/5\), the point \(Y\) on the segment
+		\((CX)\) such that \(CY = 2YX\), and, if possible, the point \(Z\) on
+		the ray \((CA\) such that
+		\(\measuredangle CXZ = 180^\circ - \measuredangle ABC\). We denote by
+		\(\Sigma\) the set of all triangles \(T\) for which
+		\(\measuredangle XYZ = 45^\circ\).
+
+		Prove that all the triangles from \(\Sigma\) are similar and find the
+		measure of their smallest angle.
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(ABC\) be a triangle, \(\Omega\) its incircle and \(\Omega_a\),
+		\(\Omega_b\), \(\Omega_c\) three circles orthogonal to \(\Omega\)
+		passing through \(B\) and \(C\), \(A\) and \(C\), and \(A\) and \(B\)
+		respectively. The circles \(\Omega_a\), \(\Omega_b\) meet again in
+		\(C'\); in the same way we obtain the points \(B'\) and \(A'\). Prove
+		that the radius of the circumcircle of \(A'B'C'\) is half the radius of
+		\(\Omega\).
+
+		\hfill\emph{(France)}
+
+	\selitem Two circles \(\Omega_1\) and \(\Omega_2\) touch internally the
+		circle \(\Omega\) in \(M\) and \(N\), and the center of \(\Omega_2\) is
+		on \(\Omega_1\). The common chord of the circles \(\Omega_1\) and
+		\(\Omega_2\) intersects \(\Omega\) in \(A\) and \(B\). \(MA\) and \(MB\)
+		intersect \(\Omega_1\) in \(C\) and \(D\). Prove that \(\Omega_2\) is
+		tangent to \(CD\).
+
+		\hfill\emph{(Russia)}
+
+	\item The point \(M\) inside the convex quadrilateral \(ABCD\) is such that
+		\[
+			MA = MC, \quad \angle AMB = \angle MAD + \angle MCD,
+			\quad \angle CMD = \angle MCB + \angle MAB.
+		\]
+		Prove that \(AB \cdot CM = BC \cdot MD\) and
+		\(BM \cdot AD = MA \cdot CD\).
+
+		\hfill\emph{(Armenia)}
+
+	\item Points \(A\), \(B\), \(C\) divide the circumcircle \(\Omega\) of the
+		triangle \(ABC\) into three arcs. Let \(X\) be a variable point on the
+		arc \(AB\), and let \(O_1\), \(O_2\) be the incenters of the triangles
+		\(CAX\) and \(CBX\). Prove that the circumcircle of the triangle
+		\(XO_1O_2\) intersects \(\Omega\) in a fixed point.
+
+		\hfill\emph{(Russia)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem Find all pairs of positive integers \((x, p)\) such that \(p\) is a
+		prime, \(x \le 2p\), and \(x^{p-1}\) is a divisor of \((p - 1)^x + 1\).
+
+		\hfill\emph{(Taiwan)}
+
+	\item Prove that every positive rational number can be represented in the
+		form \((a^3 + b^3)/(c^3 + d^3)\), where \(a\), \(b\), \(c\), \(d\) are
+		positive integers.
+
+		\hfill\emph{(Armenia)}
+
+	\item Prove that there exist two strictly increasing sequences \((a_n)\) and
+		\((b_n)\) such that \(a_n(a_n + 1)\) divides \(b_n^2 + 1\) for every
+		natural number \(n\).
+
+		\hfill\emph{(Russia)}
+
+	\item Denote by \(S\) the set of all primes \(p\) such that the decimal
+		representation of \(1/p\) has its fundamental period divisible by \(3\).
+		For every \(p \in S\) such that \(1/p\) has its fundamental period
+		\(3r\) one may write
+		\(1/p = 0.a_1a_2 \ldots a_{3r}a_1a_2 \ldots a_{3r} \ldots\), where
+		\(r = r(p)\); for every \(p \in S\) and every integer \(k \ge 1\) define
+		\(f(k, p)\) by
+		\[
+			f(k, p) = a_k + a_{k+r(p)} + a_{k+2r(p)}.
+		\]
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that \(S\) is infinite.
+			\item Find the highest value of \(f(k, p)\) for \(k \ge 1\) and
+				\(p \in S\).
+		\end{enumerate}
+
+		\hfill\emph{(France)}
+
+	\item Let \(n\), \(k\) be positive integers such that \(n\) is not divisible
+		by \(3\) and \(k \ge n\). Prove that there exists a positive integer
+		\(m\) that is divisible by \(n\) and the sum of whose digits in decimal
+		representation is \(k\).
+
+		\hfill\emph{(Armenia)}
+
+	\item Prove that for every real number \(M\) there exists an infinite
+		arithmetic progression such that:
+		\begin{enumerate}[label=(\roman*)]
+			\item each term is a positive integer and the common difference is
+				not divisible by \(10\);
+			\item the sum of the digits of each term (in decimal representation)
+				exceeds \(M\).
+		\end{enumerate}
+
+		\hfill\emph{(Belarus)}
+\end{enumerate}

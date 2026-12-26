@@ -1,0 +1,367 @@
+\section{1996}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(a\), \(b\), and \(c\) be positive real numbers such that
+		\(abc = 1\). Prove that
+		\[
+			\frac{ab}{a^5 + b^5 + ab} + \frac{bc}{b^5 + c^5 + bc}
+			+ \frac{ca}{c^5 + a^5 + ca} \le 1.
+		\]
+		When does equality hold?
+
+		\hfill\emph{(Slovenia)}
+
+	\item Let \(a_1 \ge a_2 \ge \dots \ge a_n\) be real numbers such that
+		\[
+			a_1^k + a_2^k + \dots + a_n^k \ge 0
+		\]
+		for all integers \(k > 0\). Let
+		\(p = \max\{\lvert a_1 \rvert, \ldots, \lvert a_n \rvert\}\). Prove that
+		\(p = a_1\) and that
+		\[
+			(x - a_1)(x - a_2) \cdots (x - a_n) \le x^n - a_1^n
+		\]
+		for all \(x > a_1\).
+
+		\hfill\emph{(Ireland)}
+
+	\item Let \(a > 2\) be given, and define recursively
+		\[
+			a_0 = 1, \qquad a_1 = a, \qquad a_{n+1}
+			= \left(\frac{a_n^2}{a_{n-1}^2} - 2\right)a_n.
+		\]
+		Show that for all \(k \in \mathbb{N}\), we have
+		\[
+			\frac{1}{a_0} + \frac{1}{a_1} + \frac{1}{a_2} + \dots
+			+ \frac{1}{a_k} < \frac{1}{2}\left(2 + a - \sqrt{a^2 - 4}\right).
+		\]
+
+		\hfill\emph{(Greece)}
+
+	\item Let \(a_1\), \(a_2\), \dots, \(a_n\) be nonnegative real numbers, not
+		all zero.
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that \(x^n - a_1x^{n-1} - \dots - a_{n-1}x - a_n = 0\)
+				has precisely one positive real root.
+			\item Let \(A = \sum_{j=1}^n a_j\), \(B = \sum_{j=1}^n ja_j\), and
+				let \(R\) be the positive real root of the equation in part (a).
+				Prove that
+				\[
+					A^A \le R^B.
+				\]
+		\end{enumerate}
+
+		\hfill\emph{(South Korea)}
+
+	\item Let \(P(x)\) be the real polynomial function
+		\(P(x) = ax^3 + bx^2 + cx + d\). Prove that if
+		\(\lvert P(x) \rvert \le 1\) for all \(x\) such that
+		\(\lvert x \rvert \le 1\), then
+		\[
+			\lvert a \rvert + \lvert b \rvert + \lvert c \rvert
+			+ \lvert d \rvert \le 7.
+		\]
+
+		\hfill\emph{(Romania)}
+
+	\item Let \(n\) be an even positive integer. Prove that there exists a
+		positive integer \(k\) such that
+		\[
+			k = f(x)(x + 1)^n + g(x)(x^n + 1)
+		\]
+		for some polynomials \(f(x)\), \(g(x)\) having integer coefficients. If
+		\(k_0\) denotes the least such \(k\), determine \(k_0\) as a function of
+		\(n\).
+
+		\hfill\emph{(Ireland)}
+
+	\altitem{a} Let \(n\) be an even positive integer. Prove that there
+		exists a positive integer \(k\) such that
+		\[
+			k = f(x)(x + 1)^n + g(x)(x^n + 1)
+		\]
+		for some polynomials \(f(x)\), \(g(x)\) having integer coefficients. If
+		\(k_0\) denotes the least such \(k\), show that \(k_0 = 2^q\), where
+		\(q\) is the odd integer determined by \(n = q2^r\),
+		\(r \in \mathbb{N}\).
+
+		\hfill\emph{(Ireland)}
+
+	\altitem{b} Prove that for each positive integer \(n\), there exist
+		polynomials \(f(x)\), \(g(x)\) having integer coefficients such that
+		\[
+			f(x)(x + 1)^{2^n} + g(x)(x^{2^n} + 1) = 2.
+		\]
+
+		\hfill\emph{(Ireland)}
+
+	\item Let \(f\) be a function from the set of real numbers \(\mathbb{R}\)
+		into itself such that for all \(x \in \mathbb{R}\), we have
+		\(\lvert f(x) \rvert \le 1\) and
+		\[
+			f\left(x + \frac{13}{42}\right) + f(x)
+			= f\left(x + \frac{1}{6}\right) + f\left(x + \frac{1}{7}\right).
+		\]
+		Prove that \(f\) is a periodic function (that is, there exists a nonzero
+		real number \(c\) such that \(f(x + c) = f(x)\) for all
+		\(x \in \mathbb{R}\)).
+
+		\hfill\emph{(Armenia)}
+
+	\selitem Let \(\mathbb{N}_0\) denote the set of nonnegative integers. Find
+		all functions \(f\) from \(\mathbb{N}_0\) into itself such that
+		\[
+			f(m + f(n)) = f(f(m)) + f(n), \qquad \forall m, n \in \mathbb{N}_0.
+		\]
+
+		\hfill\emph{(Romania)}
+
+	\item Let the sequence \(a(n)\), \(n = 1, 2, 3, \ldots\), be generated as
+		follows: \(a(1) = 0\), and for \(n > 1\),
+		\[
+			a(n) = a([n/2]) + (-1)^{\frac{n(n+1)}{2}}.
+			\qquad (\text{Here } [t] = \text{the greatest integer} \le t.)
+		\]
+		\begin{enumerate}[label=(\alph*)]
+			\item Determine the maximum and minimum value of \(a(n)\) over
+				\(n \le 1996\) and find all \(n \le 1996\) for which these
+				extreme values are attained.
+			\item How many terms \(a(n)\), \(n \le 1996\), are equal to \(0\)?
+		\end{enumerate}
+
+		\hfill\emph{(Poland)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem We are given a positive integer \(r\) and a rectangular board
+		\(ABCD\) with dimensions \(\lvert AB \rvert = 20\),
+		\(\lvert BC \rvert = 12\). The rectangle is divided into a grid of
+		\(20 \times 12\) unit squares. The following moves are permitted on the
+		board: One can move from one square to another only if the distance
+		between the centers of the two squares is \(\sqrt{r}\). The task is to
+		find a sequence of moves leading from the square corresponding to vertex
+		\(A\) to the square corresponding to vertex \(B\).
+		\begin{enumerate}[label=(\alph*)]
+			\item Show that the task cannot be done if \(r\) is divisible by
+				\(2\) or \(3\).
+			\item Prove that the task is possible when \(r = 73\).
+			\item Is there a solution when \(r = 97\)?
+		\end{enumerate}
+
+		\hfill\emph{(Finland)}
+
+	\item An \((n - 1) \times (n - 1)\) square is divided into \((n - 1)^2\)
+		unit squares in the usual manner. Each of the \(n^2\) vertices of these
+		squares is to be colored red or blue. Find the number of different
+		colorings such that each unit square has exactly two red vertices. (Two
+		coloring schemes are regarded as different if at least one vertex is
+		colored differently in the two schemes.)
+
+		\hfill\emph{(Ukraine)}
+
+	\item Let \(k\), \(m\), \(n\) be integers such that
+		\(1 < n \le m - 1 \le k\). Determine the maximum size of a subset \(S\)
+		of the set \(\{1, 2, 3, \ldots, k\}\) such that no \(n\) distinct
+		elements of \(S\) add up to \(m\).
+
+		\hfill\emph{(United States)}
+
+	\item Determine whether or not there exist two disjoint infinite sets
+		\(\mathscr{A}\) and \(\mathscr{B}\) of points in the plane satisfying
+		the following conditions:
+		\begin{enumerate}[label=(\roman*)]
+			\item No three points in \(\mathscr{A} \cup \mathscr{B}\) are
+				collinear, and the distance between any two points in
+				\(\mathscr{A} \cup \mathscr{B}\) is at least \(1\).
+			\item There is a point of \(\mathscr{A}\) in any triangle whose
+				vertices are in \(\mathscr{B}\), and there is a point of
+				\(\mathscr{B}\) in any triangle whose vertices are in
+				\(\mathscr{A}\).
+		\end{enumerate}
+
+		\hfill\emph{(Finland)}
+
+	\selitem Let \(p\), \(q\), \(n\) be three positive integers with
+		\(p + q < n\). Let \((x_0, x_1, \ldots, x_n)\) be an \((n + 1)\)-tuple
+		of integers satisfying the following conditions:
+		\begin{enumerate}[label=(\roman*)]
+			\item \(x_0 = x_n = 0\).
+			\item For each \(i\) with \(1 \le i \le n\), either
+				\(x_i - x_{i-1} = p\) or \(x_i - x_{i-1} = -q\).
+		\end{enumerate}
+		Show that there exists a pair \((i, j)\) of distinct indices with
+		\((i, j) \ne (0, n)\) such that \(x_i = x_j\).
+
+		\hfill\emph{(France)}
+
+	\item A finite number of beans are placed on an infinite row of squares. A
+		sequence of moves is performed as follows: At each stage a square
+		containing more than one bean is chosen. Two beans are taken from this
+		square; one of them is placed on the square immediately to the left, and
+		the other is placed on the square immediately to the right of the chosen
+		square. The sequence terminates if at some point there is at most one
+		bean on each square. Given some initial configuration, show that any
+		legal sequence of moves will terminate after the same number of steps
+		and with the same final configuration.
+
+		\hfill\emph{(Canada)}
+
+	\item Let \(U\) be a finite set and let \(f\), \(g\) be bijective functions
+		from \(U\) onto itself. Let
+		\[
+			S = \{w \in U : f(f(w)) = g(g(w))\}, \qquad T
+			= \{w \in U : f(g(w)) = g(f(w))\},
+		\]
+		and suppose that \(U = S \cup T\). Prove that for every \(w \in U\),
+		\(f(w) \in S\) if and only if \(g(w) \in S\).
+
+		\hfill\emph{(Ireland)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let triangle \(ABC\) have orthocenter \(H\), and let \(P\) be a point
+		on its circumcircle, distinct from \(A\), \(B\), \(C\). Let \(E\) be the
+		foot of the altitude \(BH\), let \(PAQB\) and \(PARC\) be
+		parallelograms, and let \(AQ\) meet \(HR\) in \(X\). Prove that \(EX\)
+		is parallel to \(AP\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\selitem Let \(P\) be a point inside \(\triangle ABC\) such that
+		\[
+			\angle APB - \angle C = \angle APC - \angle B.
+		\]
+		Let \(D\), \(E\) be the incenters of \(\triangle APB\),
+		\(\triangle APC\) respectively. Show that \(AP\), \(BD\) and \(CE\) meet
+		in a point.
+
+		\hfill\emph{(Canada)}
+
+	\item Let \(ABC\) be an acute-angled triangle with \(BC > CA\). Let \(O\) be
+		the circumcenter, \(H\) its orthocenter, and \(F\) the foot of its
+		altitude \(CH\). Let the perpendicular to \(OF\) at \(F\) meet the side
+		\(CA\) at \(P\). Prove that \(\angle FHP = \angle BAC\).
+
+		\emph{Possible second part:} What happens if
+		\(\lvert BC \rvert \le \lvert CA \rvert\) (the triangle still being
+		acute-angled)?
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(\triangle ABC\) be an equilateral triangle and let \(P\) be a
+		point in its interior. Let the lines \(AP\), \(BP\), \(CP\) meet the
+		sides \(BC\), \(CA\), \(AB\) in the points \(A_1\), \(B_1\), \(C_1\)
+		respectively. Prove that
+		\[
+			A_1B_1 \cdot B_1C_1 \cdot C_1A_1 \ge A_1B \cdot B_1C \cdot C_1A.
+		\]
+
+		\hfill\emph{(United States)}
+
+	\selitem Let \(ABCDEF\) be a convex hexagon such that \(AB\) is parallel to
+		\(DE\), \(BC\) is parallel to \(EF\), and \(CD\) is parallel to \(AF\).
+		Let \(R_A\), \(R_C\), \(R_E\) be the circumradii of triangles \(FAB\),
+		\(BCD\), \(DEF\) respectively, and let \(P\) denote the perimeter of the
+		hexagon. Prove that
+		\[
+			R_A + R_C + R_E \ge \frac{P}{2}.
+		\]
+
+		\hfill\emph{(Armenia)}
+
+	\item Let the sides of two rectangles be \(\{a, b\}\) and \(\{c, d\}\) with
+		\(a < c \le d < b\) and \(ab < cd\). Prove that the first rectangle can
+		be placed within the second one if and only if
+		\[
+			(b^2 - a^2)^2 \le (bd - ac)^2 + (bc - ad)^2.
+		\]
+
+		\hfill\emph{(Armenia)}
+
+	\item Let \(ABC\) be an acute-angled triangle with circumcenter \(O\) and
+		circumradius \(R\). Let \(AO\) meet the circle \(BOC\) again in \(A'\),
+		let \(BO\) meet the circle \(COA\) again in \(B'\), and let \(CO\) meet
+		the circle \(AOB\) again in \(C'\). Prove that
+		\[
+			OA' \cdot OB' \cdot OC' \ge 8R^3.
+		\]
+		When does equality hold?
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(ABCD\) be a convex quadrilateral, and let \(R_A\), \(R_B\),
+		\(R_C\), and \(R_D\) denote the circumradii of the triangles \(DAB\),
+		\(ABC\), \(BCD\), and \(CDA\) respectively. Prove that
+		\(R_A + R_C > R_B + R_D\) if and only if
+		\[
+			\angle A + \angle C > \angle B + \angle D.
+		\]
+
+		\hfill\emph{(Russia)}
+
+	\item In the plane are given a point \(O\) and a polygon \(\mathscr{F}\)
+		(not necessarily convex). Let \(P\) denote the perimeter of
+		\(\mathscr{F}\), \(D\) the sum of the distances from \(O\) to the
+		vertices of \(\mathscr{F}\), and \(H\) the sum of the distances from
+		\(O\) to the lines containing the sides of \(\mathscr{F}\). Prove that
+		\[
+			D^2 - H^2 \ge \frac{P^2}{4}.
+		\]
+
+		\hfill\emph{(Ukraine)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Four integers are marked on a circle. At each step we simultaneously
+		replace each number by the difference between this number and the next
+		number on the circle, in a given direction (that is, the numbers \(a\),
+		\(b\), \(c\), \(d\) are replaced by \(a - b\), \(b - c\), \(c - d\),
+		\(d - a\)). Is it possible after \(1996\) such steps to have numbers
+		\(a\), \(b\), \(c\), \(d\) such that the numbers
+		\(\lvert bc - ad \rvert\), \(\lvert ac - bd \rvert\),
+		\(\lvert ab - cd \rvert\) are primes?
+
+		\hfill\emph{(Ukraine)}
+
+	\selitem The positive integers \(a\) and \(b\) are such that the numbers
+		\(15a + 16b\) and \(16a - 15b\) are both squares of positive integers.
+		What is the least possible value that can be taken on by the smaller of
+		these two squares?
+
+		\hfill\emph{(Russia)}
+
+	\item A finite sequence of integers \(a_0\), \(a_1\), \dots, \(a_n\) is
+		called \emph{quadratic} if for each \(i \in \{1, 2, \ldots, n\}\) we
+		have the equality \(\lvert a_i - a_{i-1} \rvert = i^2\).
+		\begin{enumerate}[label=(\alph*)]
+			\item Prove that for any two integers \(b\) and \(c\), there exist a
+				natural number \(n\) and a quadratic sequence with \(a_0 = b\)
+				and \(a_n = c\).
+			\item Find the smallest natural number \(n\) for which there exists
+				a quadratic sequence with \(a_0 = 0\) and \(a_n = 1996\).
+		\end{enumerate}
+
+		\hfill\emph{(Bulgaria)}
+
+	\item Find all positive integers \(a\) and \(b\) for which
+		\[
+			\left[\frac{a^2}{b}\right] + \left[\frac{b^2}{a}\right]
+			= \left[\frac{a^2 + b^2}{ab}\right] + ab
+		\]
+		where as usual, \([t]\) refers to greatest integer that is less than or
+		equal to \(t\).
+
+		\hfill\emph{(Bulgaria)}
+
+	\item Let \(\mathbb{N}_0\) denote the set of nonnegative integers. Find a
+		bijective function \(f\) from \(\mathbb{N}_0\) into \(\mathbb{N}_0\)
+		such that for all \(m, n \in \mathbb{N}_0\),
+		\[
+			f(3mn + m + n) = 4f(m)f(n) + f(m) + f(n).
+		\]
+
+		\hfill\emph{(Romania)}
+\end{enumerate}

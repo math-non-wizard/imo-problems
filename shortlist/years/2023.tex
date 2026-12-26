@@ -1,0 +1,577 @@
+\section{2023}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Professor Oak is feeding his \(100\) Pok\'emon. Each Pok\'emon has a
+		bowl whose capacity is a positive real number of kilograms. These
+		capacities are known to Professor Oak. The total capacity of all the
+		bowls is \(100\) kilograms. Professor Oak distributes \(100\) kilograms
+		of food in such a way that each Pok\'emon receives a non-negative
+		integer number of kilograms of food (which may be larger than the
+		capacity of their bowl). The \emph{dissatisfaction level} of a Pok\'emon
+		who received \(N\) kilograms of food and whose bowl has a capacity of
+		\(C\) kilograms is equal to \(\lvert N - C \rvert\).
+
+		Find the smallest real number \(D\) such that, regardless of the
+		capacities of the bowls, Professor Oak can distribute the food in a way
+		that the sum of the dissatisfaction levels over all the \(100\)
+		Pok\'emon is at most \(D\).
+
+		\hfill\emph{(Ukraine)}
+
+	\item Let \(\mathbb{R}\) be the set of real numbers. Let
+		\(f\colon \mathbb{R} \to \mathbb{R}\) be a function such that
+		\[
+			f(x + y)f(x - y) \ge f(x)^2 - f(y)^2
+		\]
+		for every \(x, y \in \mathbb{R}\). Assume that the inequality is strict
+		for some \(x_0, y_0 \in \mathbb{R}\).
+
+		Prove that \(f(x) \ge 0\) for every \(x \in \mathbb{R}\) or
+		\(f(x) \le 0\) for every \(x \in \mathbb{R}\).
+
+		\hfill\emph{(Malaysia)}
+
+	\selitem Let \(x_1\), \(x_2\), \dots, \(x_{2023}\) be \emph{distinct} real
+		positive numbers such that
+		\[
+			a_n = \sqrt{(x_1 + x_2 + \dots + x_n)\left(\frac{1}{x_1}
+				+ \frac{1}{x_2} + \dots + \frac{1}{x_n}\right)}
+		\]
+		is an integer for every \(n = 1, 2, \ldots, 2023\). Prove that
+		\(a_{2023} \ge 3034\).
+
+		\hfill\emph{(Netherlands)}
+
+	\item Let \(\mathbb{R}_{>0}\) be the set of positive real numbers. Determine
+		all functions \(f\colon \mathbb{R}_{>0} \to \mathbb{R}_{>0}\) such that
+		\[
+			x\bigl(f(x) + f(y)\bigr) \ge \bigl(f(f(x)) + y\bigr)f(y)
+		\]
+		for every \(x, y \in \mathbb{R}_{>0}\).
+
+		\hfill\emph{(Belgium)}
+
+	\item Let \(a_1\), \(a_2\), \dots, \(a_{2023}\) be positive integers such
+		that
+		\begin{itemize}
+			\item \(a_1\), \(a_2\), \dots, \(a_{2023}\) is a permutation of
+				\(1\), \(2\), \dots, \(2023\), and
+			\item \(\lvert a_1 - a_2 \rvert\), \(\lvert a_2 - a_3 \rvert\),
+				\dots, \(\lvert a_{2022} - a_{2023} \rvert\) is a permutation of
+				\(1\), \(2\), \dots, \(2022\).
+		\end{itemize}
+		Prove that \(\max\bigl(a_1, a_{2023}\bigr) \ge 507\).
+
+		\hfill\emph{(Australia)}
+
+	\selitem Let \(k \ge 2\) be an integer. Determine all sequences of positive
+		integers \(a_1\), \(a_2\), \dots{} for which there exists a monic
+		polynomial \(P\) of degree \(k\) with non-negative integer coefficients
+		such that
+		\[
+			P(a_n) = a_{n+1}a_{n+2} \cdots a_{n+k}
+		\]
+		for every integer \(n \ge 1\).
+
+		\hfill\emph{(Malaysia)}
+
+	\item Let \(N\) be a positive integer. Prove that there exist three
+		permutations \(a_1\), \(a_2\), \dots, \(a_N\); \(b_1\), \(b_2\), \dots,
+		\(b_N\); and \(c_1\), \(c_2\), \dots, \(c_N\) of \(1\), \(2\), \dots,
+		\(N\) such that
+		\[
+			\left\lvert \sqrt{a_k} + \sqrt{b_k} + \sqrt{c_k}
+			- 2\sqrt{N} \right\rvert < 2023
+		\]
+		for every \(k = 1, 2, \ldots, N\).
+
+		\hfill\emph{(China)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(m\) and \(n\) be positive integers greater than \(1\). In each
+		unit square of an \(m \times n\) grid lies a coin with its tail-side up.
+		A \emph{move} consists of the following steps:
+		\begin{enumerate}[label=\arabic*.]
+			\item select a \(2 \times 2\) square in the grid;
+			\item flip the coins in the top-left and bottom-right unit squares;
+			\item flip the coin in either the top-right or bottom-left unit
+				square.
+		\end{enumerate}
+		Determine all pairs \((m, n)\) for which it is possible that every coin
+		shows head-side up after a finite number of moves.
+
+		\hfill\emph{(Thailand)}
+
+	\item Determine the maximal length \(L\) of a sequence \(a_1\), \dots,
+		\(a_L\) of positive integers satisfying both the following properties:
+		\begin{itemize}
+			\item every term in the sequence is less than or equal to
+				\(2^{2023}\), and
+			\item there does not exist a consecutive subsequence \(a_i\),
+				\(a_{i+1}\), \dots, \(a_j\) (where \(1 \le i \le j \le L\)) with
+				a choice of signs \(s_i, s_{i+1}, \ldots, s_j \in \{1, -1\}\)
+				for which
+				\[
+					s_ia_i + s_{i+1}a_{i+1} + \dots + s_ja_j = 0.
+				\]
+		\end{itemize}
+
+		\hfill\emph{(Czech Republic)}
+
+	\selitem Let \(n\) be a positive integer. We arrange \(1 + 2 + \dots + n\)
+		circles in a triangle with \(n\) rows, such that the \(i\)th row
+		contains exactly \(i\) circles. The following figure shows the case
+		\(n = 6\).
+		\begin{center}
+			\begin{tikzpicture}[x=1pt, y=1pt]
+				\draw[line width=0.4pt] (66.14, 119.03)
+					.. controls (66.14, 123.73) and (62.33, 127.54)
+					.. (57.64, 127.54) .. controls (52.94, 127.54)
+					and (49.13, 123.73) .. (49.13, 119.03)
+					.. controls (49.13, 114.34) and (52.94, 110.53)
+					.. (57.64, 110.53) .. controls (62.33, 110.53)
+					and (66.14, 114.34) .. (66.14, 119.03)
+					-- cycle (57.64, 119.03);
+				\draw[line width=0.4pt] (57.64, 104.3) .. controls (57.64, 109)
+					and (53.83, 112.81) .. (49.13, 112.81)
+					.. controls (44.44, 112.81) and (40.63, 109)
+					.. (40.63, 104.3) .. controls (40.63, 99.61)
+					and (44.44, 95.8) .. (49.13, 95.8) .. controls (53.83, 95.8)
+					and (57.64, 99.61) .. (57.64, 104.3)
+					-- cycle (49.13, 104.3);
+				\draw[line width=0.4pt] (74.65, 104.3) .. controls (74.65, 109)
+					and (70.84, 112.81) .. (66.14, 112.81)
+					.. controls (61.45, 112.81) and (57.64, 109)
+					.. (57.64, 104.3) .. controls (57.64, 99.61)
+					and (61.45, 95.8) .. (66.14, 95.8) .. controls (70.84, 95.8)
+					and (74.65, 99.61) .. (74.65, 104.3)
+					-- cycle (66.14, 104.3);
+				\draw[line width=0.4pt] (49.13, 89.57)
+					.. controls (49.13, 94.27) and (45.33, 98.08)
+					.. (40.63, 98.08) .. controls (35.93, 98.08)
+					and (32.13, 94.27) .. (32.13, 89.57)
+					.. controls (32.13, 84.88) and (35.93, 81.07)
+					.. (40.63, 81.07) .. controls (45.33, 81.07)
+					and (49.13, 84.88) .. (49.13, 89.57)
+					-- cycle (40.63, 89.57);
+				\draw[line width=0.4pt] (66.14, 89.57)
+					.. controls (66.14, 94.27) and (62.33, 98.08)
+					.. (57.64, 98.08) .. controls (52.94, 98.08)
+					and (49.13, 94.27) .. (49.13, 89.57)
+					.. controls (49.13, 84.88) and (52.94, 81.07)
+					.. (57.64, 81.07) .. controls (62.33, 81.07)
+					and (66.14, 84.88) .. (66.14, 89.57)
+					-- cycle (57.64, 89.57);
+				\draw[line width=0.4pt] (83.15, 89.57)
+					.. controls (83.15, 94.27) and (79.34, 98.08)
+					.. (74.65, 98.08) .. controls (69.95, 98.08)
+					and (66.14, 94.27) .. (66.14, 89.57)
+					.. controls (66.14, 84.88) and (69.95, 81.07)
+					.. (74.65, 81.07) .. controls (79.34, 81.07)
+					and (83.15, 84.88) .. (83.15, 89.57)
+					-- cycle (74.65, 89.57);
+				\draw[line width=0.4pt] (40.63, 74.84)
+					.. controls (40.63, 79.54) and (36.82, 83.35)
+					.. (32.13, 83.35) .. controls (27.43, 83.35)
+					and (23.62, 79.54) .. (23.62, 74.84)
+					.. controls (23.62, 70.15) and (27.43, 66.34)
+					.. (32.13, 66.34) .. controls (36.82, 66.34)
+					and (40.63, 70.15) .. (40.63, 74.84)
+					-- cycle (32.13, 74.84);
+				\draw[line width=0.4pt] (57.64, 74.84)
+					.. controls (57.64, 79.54) and (53.83, 83.35)
+					.. (49.13, 83.35) .. controls (44.44, 83.35)
+					and (40.63, 79.54) .. (40.63, 74.84)
+					.. controls (40.63, 70.15) and (44.44, 66.34)
+					.. (49.13, 66.34) .. controls (53.83, 66.34)
+					and (57.64, 70.15) .. (57.64, 74.84)
+					-- cycle (49.13, 74.84);
+				\draw[line width=0.4pt] (74.65, 74.84)
+					.. controls (74.65, 79.54) and (70.84, 83.35)
+					.. (66.14, 83.35) .. controls (61.45, 83.35)
+					and (57.64, 79.54) .. (57.64, 74.84)
+					.. controls (57.64, 70.15) and (61.45, 66.34)
+					.. (66.14, 66.34) .. controls (70.84, 66.34)
+					and (74.65, 70.15) .. (74.65, 74.84)
+					-- cycle (66.14, 74.84);
+				\draw[line width=0.4pt] (91.65, 74.84)
+					.. controls (91.65, 79.54) and (87.85, 83.35)
+					.. (83.15, 83.35) .. controls (78.45, 83.35)
+					and (74.65, 79.54) .. (74.65, 74.84)
+					.. controls (74.65, 70.15) and (78.45, 66.34)
+					.. (83.15, 66.34) .. controls (87.85, 66.34)
+					and (91.65, 70.15) .. (91.65, 74.84)
+					-- cycle (83.15, 74.84);
+				\draw[line width=0.4pt] (32.13, 60.11)
+					.. controls (32.13, 64.81) and (28.32, 68.62)
+					.. (23.62, 68.62) .. controls (18.92, 68.62)
+					and (15.12, 64.81) .. (15.12, 60.11)
+					.. controls (15.12, 55.42) and (18.92, 51.61)
+					.. (23.62, 51.61) .. controls (28.32, 51.61)
+					and (32.13, 55.42) .. (32.13, 60.11)
+					-- cycle (23.62, 60.11);
+				\draw[line width=0.4pt] (49.13, 60.11)
+					.. controls (49.13, 64.81) and (45.33, 68.62)
+					.. (40.63, 68.62) .. controls (35.93, 68.62)
+					and (32.13, 64.81) .. (32.13, 60.11)
+					.. controls (32.13, 55.42) and (35.93, 51.61)
+					.. (40.63, 51.61) .. controls (45.33, 51.61)
+					and (49.13, 55.42) .. (49.13, 60.11)
+					-- cycle (40.63, 60.11);
+				\draw[line width=0.4pt] (66.14, 60.11)
+					.. controls (66.14, 64.81) and (62.33, 68.62)
+					.. (57.64, 68.62) .. controls (52.94, 68.62)
+					and (49.13, 64.81) .. (49.13, 60.11)
+					.. controls (49.13, 55.42) and (52.94, 51.61)
+					.. (57.64, 51.61) .. controls (62.33, 51.61)
+					and (66.14, 55.42) .. (66.14, 60.11)
+					-- cycle (57.64, 60.11);
+				\draw[line width=0.4pt] (83.15, 60.11)
+					.. controls (83.15, 64.81) and (79.34, 68.62)
+					.. (74.65, 68.62) .. controls (69.95, 68.62)
+					and (66.14, 64.81) .. (66.14, 60.11)
+					.. controls (66.14, 55.42) and (69.95, 51.61)
+					.. (74.65, 51.61) .. controls (79.34, 51.61)
+					and (83.15, 55.42) .. (83.15, 60.11)
+					-- cycle (74.65, 60.11);
+				\draw[line width=0.4pt] (100.16, 60.11)
+					.. controls (100.16, 64.81) and (96.35, 68.62)
+					.. (91.65, 68.62) .. controls (86.96, 68.62)
+					and (83.15, 64.81) .. (83.15, 60.11)
+					.. controls (83.15, 55.42) and (86.96, 51.61)
+					.. (91.65, 51.61) .. controls (96.35, 51.61)
+					and (100.16, 55.42) .. (100.16, 60.11)
+					-- cycle (91.65, 60.11);
+				\draw[line width=0.4pt] (23.62, 45.38)
+					.. controls (23.62, 50.08) and (19.81, 53.89)
+					.. (15.12, 53.89) .. controls (10.42, 53.89)
+					and (6.61, 50.08) .. (6.61, 45.38) .. controls (6.61, 40.69)
+					and (10.42, 36.88) .. (15.12, 36.88)
+					.. controls (19.81, 36.88) and (23.62, 40.69)
+					.. (23.62, 45.38) -- cycle (15.12, 45.38);
+				\draw[line width=0.4pt] (40.63, 45.38)
+					.. controls (40.63, 50.08) and (36.82, 53.89)
+					.. (32.13, 53.89) .. controls (27.43, 53.89)
+					and (23.62, 50.08) .. (23.62, 45.38)
+					.. controls (23.62, 40.69) and (27.43, 36.88)
+					.. (32.13, 36.88) .. controls (36.82, 36.88)
+					and (40.63, 40.69) .. (40.63, 45.38)
+					-- cycle (32.13, 45.38);
+				\draw[line width=0.4pt] (57.64, 45.38)
+					.. controls (57.64, 50.08) and (53.83, 53.89)
+					.. (49.13, 53.89) .. controls (44.44, 53.89)
+					and (40.63, 50.08) .. (40.63, 45.38)
+					.. controls (40.63, 40.69) and (44.44, 36.88)
+					.. (49.13, 36.88) .. controls (53.83, 36.88)
+					and (57.64, 40.69) .. (57.64, 45.38)
+					-- cycle (49.13, 45.38);
+				\draw[line width=0.4pt] (74.65, 45.38)
+					.. controls (74.65, 50.08) and (70.84, 53.89)
+					.. (66.14, 53.89) .. controls (61.45, 53.89)
+					and (57.64, 50.08) .. (57.64, 45.38)
+					.. controls (57.64, 40.69) and (61.45, 36.88)
+					.. (66.14, 36.88) .. controls (70.84, 36.88)
+					and (74.65, 40.69) .. (74.65, 45.38)
+					-- cycle (66.14, 45.38);
+				\draw[line width=0.4pt] (91.65, 45.38)
+					.. controls (91.65, 50.08) and (87.85, 53.89)
+					.. (83.15, 53.89) .. controls (78.45, 53.89)
+					and (74.65, 50.08) .. (74.65, 45.38)
+					.. controls (74.65, 40.69) and (78.45, 36.88)
+					.. (83.15, 36.88) .. controls (87.85, 36.88)
+					and (91.65, 40.69) .. (91.65, 45.38)
+					-- cycle (83.15, 45.38);
+				\draw[line width=0.4pt] (108.66, 45.38)
+					.. controls (108.66, 50.08) and (104.86, 53.89)
+					.. (100.16, 53.89) .. controls (95.46, 53.89)
+					and (91.65, 50.08) .. (91.65, 45.38)
+					.. controls (91.65, 40.69) and (95.46, 36.88)
+					.. (100.16, 36.88) .. controls (104.86, 36.88)
+					and (108.66, 40.69) .. (108.66, 45.38)
+					-- cycle (100.16, 45.38);
+				\draw[line width=0.4pt] (7.01, 31.71) -- (108.26, 31.71);
+				\draw[line width=0.4pt] (8.88, 29.32) .. controls (8.51, 30.76)
+					and (7.66, 31.43) .. (6.81, 31.71) .. controls (7.66, 31.99)
+					and (8.51, 32.67) .. (8.88, 34.1);
+				\draw[line width=0.4pt] (106.39, 34.1)
+					.. controls (106.77, 32.67) and (107.61, 31.99)
+					.. (108.46, 31.71) .. controls (107.61, 31.43)
+					and (106.77, 30.76) .. (106.39, 29.32);
+				\node[anchor=base west, inner sep=0pt]
+					at (43.35, 19.91) {$n = 6$};
+			\end{tikzpicture}
+		\end{center}
+		In this triangle, a \emph{ninja-path} is a sequence of circles obtained
+		by repeatedly going from a circle to one of the two circles directly
+		below it. In terms of \(n\), find the largest value of \(k\) such that
+		if one circle from every row is coloured red, we can always find a
+		ninja-path in which at least \(k\) of the circles are red.
+
+		\hfill\emph{(Netherlands)}
+
+	\item Let \(n \ge 2\) be a positive integer. Paul has a \(1 \times n^2\)
+		rectangular strip consisting of \(n^2\) unit squares, where the \(i\)th
+		square is labelled with \(i\) for all \(1 \le i \le n^2\). He wishes to
+		cut the strip into several pieces, where each piece consists of a number
+		of consecutive unit squares, and then \emph{translate} (without rotating
+		or flipping) the pieces to obtain an \(n \times n\) square satisfying
+		the following property: if the unit square in the \(i\)th row and
+		\(j\)th column is labelled with \(a_{ij}\), then
+		\(a_{ij} - (i + j - 1)\) is divisible by \(n\).
+
+		Determine the smallest number of pieces Paul needs to make in order to
+		accomplish this.
+
+		\hfill\emph{(United States)}
+
+	\item Elisa has \(2023\) treasure chests, all of which are unlocked and
+		empty at first. Each day, Elisa adds a new gem to one of the unlocked
+		chests of her choice, and afterwards, a fairy acts according to the
+		following rules:
+		\begin{itemize}
+			\item if more than one chests are unlocked, it locks one of them, or
+			\item if there is only one unlocked chest, it unlocks all the
+				chests.
+		\end{itemize}
+		Given that this process goes on forever, prove that there is a constant
+		\(C\) with the following property: Elisa can ensure that the difference
+		between the numbers of gems in any two chests never exceeds \(C\),
+		regardless of how the fairy chooses the chests to lock.
+
+		\hfill\emph{(Israel)}
+
+	\item Let \(N\) be a positive integer, and consider an \(N \times N\) grid.
+		A \emph{right-down path} is a sequence of grid cells such that each cell
+		is either one cell to the right of or one cell below the previous cell
+		in the sequence. A \emph{right-up path} is a sequence of grid cells such
+		that each cell is either one cell to the right of or one cell above the
+		previous cell in the sequence.
+
+		Prove that the cells of the \(N \times N\) grid cannot be partitioned
+		into less than \(N\) right-down or right-up paths. For example, the
+		following partition of the \(5 \times 5\) grid uses \(5\) paths.
+		\begin{center}
+			\begin{tikzpicture}[x=1pt, y=1pt]
+				\draw[line width=0.4pt] (4.94, 6.48)
+					-- (118.33, 6.48) (4.94, 29.16)
+					-- (118.33, 29.16) (4.94, 51.84)
+					-- (118.33, 51.84) (4.94, 74.52)
+					-- (118.33, 74.52) (4.94, 97.19)
+					-- (118.33, 97.19) (4.94, 119.86)
+					-- (118.33, 119.86) (4.94, 6.48)
+					-- (4.94, 119.87) (27.62, 6.48)
+					-- (27.62, 119.87) (50.3, 6.48)
+					-- (50.3, 119.87) (72.98, 6.48)
+					-- (72.98, 119.87) (95.66, 6.48)
+					-- (95.66, 119.87) (118.32, 6.48)
+					-- (118.32, 119.87) (118.33, 119.87);
+				\draw[line width=2.49pt] (4.94, 6.48) -- (4.94, 97.19)
+					-- (72.98, 97.19) -- (72.98, 74.52) -- (27.62, 74.52)
+					-- (27.62, 6.48) -- cycle;
+				\draw[line width=2.49pt] (4.94, 119.87) -- (4.94, 97.19)
+					-- (72.98, 97.19) -- (72.98, 119.87) -- cycle;
+				\draw[line width=2.49pt] (118.33, 119.87) -- (118.33, 97.19)
+					-- (95.66, 97.19) -- (95.66, 51.84) -- (50.3, 51.84)
+					-- (50.3, 74.52) -- (72.98, 74.52) -- (72.98, 119.87)
+					-- cycle;
+				\draw[line width=2.49pt] (95.66, 51.84) -- (50.3, 51.84)
+					-- (50.3, 74.52) -- (27.62, 74.52) -- (27.62, 29.16)
+					-- (95.66, 29.16) -- cycle;
+				\draw[line width=2.49pt] (27.62, 6.48) -- (27.62, 29.16)
+					-- (95.66, 29.16) -- (95.66, 97.19) -- (118.33, 97.19)
+					-- (118.33, 6.48) -- cycle;
+			\end{tikzpicture}
+		\end{center}
+
+		\hfill\emph{(Canada)}
+
+	\item The Imomi archipelago consists of \(n \ge 2\) islands. Between each
+		pair of distinct islands is a unique ferry line that runs in both
+		directions, and each ferry line is operated by one of \(k\) companies.
+		It is known that if any one of the \(k\) companies closes all its ferry
+		lines, then it becomes impossible for a traveller, no matter where the
+		traveller starts at, to visit all the islands exactly once (in
+		particular, not returning to the island the traveller started at).
+
+		Determine the maximal possible value of \(k\) in terms of \(n\).
+
+		\hfill\emph{(Ukraine)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(ABCDE\) be a convex pentagon such that
+		\(\angle ABC = \angle AED = 90^\circ\). Suppose that the midpoint of
+		\(CD\) is the circumcentre of triangle \(ABE\). Let \(O\) be the
+		circumcentre of triangle \(ACD\).
+
+		Prove that line \(AO\) passes through the midpoint of segment \(BE\).
+
+		\hfill\emph{(Slovakia)}
+
+	\item Let \(ABC\) be a triangle with \(AC > BC\). Let \(\omega\) be the
+		circumcircle of triangle \(ABC\) and let \(r\) be the radius of
+		\(\omega\). Point \(P\) lies on segment \(AC\) such that \(BC = CP\) and
+		point \(S\) is the foot of the perpendicular from \(P\) to line \(AB\).
+		Let ray \(BP\) intersect \(\omega\) again at \(D\) and let \(Q\) lie on
+		line \(SP\) such that \(PQ = r\) and \(S\), \(P\), \(Q\) lie on the line
+		in that order. Finally, let the line perpendicular to \(CQ\) from \(A\)
+		intersect the line perpendicular to \(DQ\) from \(B\) at \(E\).
+
+		Prove that \(E\) lies on \(\omega\).
+
+		\hfill\emph{(Iran)}
+
+	\item Let \(ABCD\) be a cyclic quadrilateral with
+		\(\angle BAD < \angle ADC\). Let \(M\) be the midpoint of the arc \(CD\)
+		not containing \(A\). Suppose there is a point \(P\) inside \(ABCD\)
+		such that \(\angle ADB = \angle CPD\) and \(\angle ADP = \angle PCB\).
+
+		Prove that lines \(AD\), \(PM\), \(BC\) are concurrent.
+
+		\hfill\emph{(Slovakia)}
+
+	\selitem Let \(ABC\) be an acute-angled triangle with \(AB < AC\). Denote
+		its circumcircle by \(\Omega\) and denote the midpoint of arc \(CAB\) by
+		\(S\). Let the perpendicular from \(A\) to \(BC\) meet \(BS\) and
+		\(\Omega\) at \(D\) and \(E \ne A\) respectively. Let the line through
+		\(D\) parallel to \(BC\) meet line \(BE\) at \(L\) and denote the
+		circumcircle of triangle \(BDL\) by \(\omega\). Let \(\omega\) meet
+		\(\Omega\) again at \(P \ne B\).
+
+		Prove that the line tangent to \(\omega\) at \(P\), and line \(BS\)
+		intersect on the internal bisector of \(\angle BAC\).
+
+		\hfill\emph{(Portugal)}
+
+	\item Let \(ABC\) be an acute-angled triangle with circumcircle \(\omega\)
+		and circumcentre \(O\). Points \(D \ne B\) and \(E \ne C\) lie on
+		\(\omega\) such that \(BD \perp AC\) and \(CE \perp AB\). Let \(CO\)
+		meet \(AB\) at \(X\), and \(BO\) meet \(AC\) at \(Y\).
+
+		Prove that the circumcircles of triangles \(BXD\) and \(CYE\) have an
+		intersection on line \(AO\).
+
+		\hfill\emph{(Malaysia)}
+
+	\item Let \(ABC\) be an acute-angled triangle with circumcircle \(\omega\).
+		A circle \(\Gamma\) is internally tangent to \(\omega\) at \(A\) and
+		also tangent to \(BC\) at \(D\). Let \(AB\) and \(AC\) intersect
+		\(\Gamma\) at \(P\) and \(Q\) respectively. Let \(M\) and \(N\) be
+		points on line \(BC\) such that \(B\) is the midpoint of \(DM\) and
+		\(C\) is the midpoint of \(DN\). Lines \(MP\) and \(NQ\) meet at \(K\)
+		and intersect \(\Gamma\) again at \(I\) and \(J\) respectively. The ray
+		\(KA\) meets the circumcircle of triangle \(IJK\) at \(X \ne K\).
+
+		Prove that \(\angle BXP = \angle CXQ\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\item Let \(ABC\) be an acute, scalene triangle with orthocentre \(H\). Let
+		\(\ell_a\) be the line through the reflection of \(B\) with respect to
+		\(CH\) and the reflection of \(C\) with respect to \(BH\). Lines
+		\(\ell_b\) and \(\ell_c\) are defined similarly. Suppose lines
+		\(\ell_a\), \(\ell_b\), and \(\ell_c\) determine a triangle
+		\(\mathcal{T}\).
+
+		Prove that the orthocentre of \(\mathcal{T}\), the circumcentre of
+		\(\mathcal{T}\) and \(H\) are collinear.
+
+		\hfill\emph{(Ukraine)}
+
+	\selitem Let \(ABC\) be an equilateral triangle. Points \(A_1\), \(B_1\),
+		\(C_1\) lie inside triangle \(ABC\) such that triangle \(A_1B_1C_1\) is
+		scalene, \(BA_1 = A_1C\), \(CB_1 = B_1A\), \(AC_1 = C_1B\) and
+		\[
+			\angle BA_1C + \angle CB_1A + \angle AC_1B = 480^\circ.
+		\]
+		Lines \(BC_1\) and \(CB_1\) intersect at \(A_2\); lines \(CA_1\) and
+		\(AC_1\) intersect at \(B_2\); and lines \(AB_1\) and \(BA_1\) intersect
+		at \(C_2\).
+
+		Prove that the circumcircles of triangles \(AA_1A_2\), \(BB_1B_2\),
+		\(CC_1C_2\) have two common points.
+
+		\hfill\emph{(United States)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem Determine all positive, composite integers \(n\) that satisfy the
+		following property: if the positive divisors of \(n\) are
+		\(1 = d_1 < d_2 < \dots < d_k = n\), then \(d_i\) divides
+		\(d_{i+1} + d_{i+2}\) for every \(1 \le i \le k - 2\).
+
+		\hfill\emph{(Colombia)}
+
+	\item Determine all pairs \((a, p)\) of positive integers with \(p\) prime
+		such that \(p^a + a^4\) is a perfect square.
+
+		\hfill\emph{(Bangladesh)}
+
+	\item For positive integers \(n\) and \(k \ge 2\) define \(E_k(n)\) as the
+		greatest exponent \(r\) such that \(k^r\) divides \(n!\). Prove that
+		there are infinitely many \(n\) such that \(E_{10}(n) > E_9(n)\) and
+		infinitely many \(m\) such that \(E_{10}(m) < E_9(m)\).
+
+		\hfill\emph{(Brazil)}
+
+	\item Let \(a_1\), \(a_2\), \dots, \(a_n\), \(b_1\), \(b_2\), \dots, \(b_n\)
+		be \(2n\) positive integers such that the \(n + 1\) products
+		\begin{gather*}
+			a_1a_2a_3 \cdots a_n,\\
+			b_1a_2a_3 \cdots a_n,\\
+			b_1b_2a_3 \cdots a_n,\\
+			\vdots\\
+			b_1b_2b_3 \cdots b_n
+		\end{gather*}
+		form a strictly increasing arithmetic progression in that order.
+		Determine the smallest positive integer that could be the common
+		difference of such an arithmetic progression.
+
+		\hfill\emph{(Canada)}
+
+	\item Let \(a_1 < a_2 < a_3 < \cdots\) be positive integers such that
+		\(a_{k+1}\) divides \(2(a_1 + a_2 + \dots + a_k)\) for every
+		\(k \ge 1\). Suppose that for infinitely many primes \(p\), there exists
+		\(k\) such that \(p\) divides \(a_k\). Prove that for every positive
+		integer \(n\), there exists \(k\) such that \(n\) divides \(a_k\).
+
+		\hfill\emph{(Netherlands)}
+
+	\item A sequence of integers \(a_0\), \(a_1\), \(a_2\), \dots{} is called
+		\emph{kawaii}, if \(a_0 = 0\), \(a_1 = 1\), and, for any positive
+		integer \(n\), we have
+		\[
+			(a_{n+1} - 3a_n + 2a_{n-1})(a_{n+1} - 4a_n + 3a_{n-1}) = 0.
+		\]
+		An integer is called \emph{kawaii} if it belongs to a kawaii sequence.
+
+		Suppose that two consecutive positive integers \(m\) and \(m + 1\) are
+		both kawaii (not necessarily belonging to the same kawaii sequence).
+		Prove that \(3\) divides \(m\), and that \(m/3\) is kawaii.
+
+		\hfill\emph{(China)}
+
+	\item Let \(a\), \(b\), \(c\), \(d\) be positive integers satisfying
+		\[
+			\frac{ab}{a + b} + \frac{cd}{c + d} =
+			\frac{(a + b)(c + d)}{a + b + c + d}.
+		\]
+		Determine all possible values of \(a + b + c + d\).
+
+		\hfill\emph{(Netherlands)}
+
+	\item Let \(\mathbb{Z}_{>0}\) be the set of positive integers. Determine all
+		functions \(f\colon \mathbb{Z}_{>0} \to \mathbb{Z}_{>0}\) such that
+		\[
+			f^{bf(a)}(a + 1) = (a + 1)f(b)
+		\]
+		holds for all \(a, b \in \mathbb{Z}_{>0}\), where
+		\(f^k(n) = f(f(\cdots f(n) \cdots))\) denotes the composition of \(f\)
+		with itself \(k\) times.
+
+		\hfill\emph{(Taiwan)}
+\end{enumerate}

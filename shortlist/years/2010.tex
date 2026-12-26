@@ -1,0 +1,594 @@
+\section{2010}
+\subsection{Algebra}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\selitem Determine all functions \(f\colon \mathbb{R} \to \mathbb{R}\) such
+		that the equality
+		\[
+			f([x]y) = f(x)[f(y)]. \tag{1}
+		\]
+		holds for all \(x, y \in \mathbb{R}\). Here, by \([x]\) we denote the
+		greatest integer not exceeding \(x\).
+
+		\hfill\emph{(France)}
+
+	\item Let the real numbers \(a\), \(b\), \(c\), \(d\) satisfy the relations
+		\(a + b + c + d = 6\) and \(a^2 + b^2 + c^2 + d^2 = 12\). Prove that
+		\[
+			36 \le 4(a^3 + b^3 + c^3 + d^3) - (a^4 + b^4 + c^4 + d^4) \le 48.
+		\]
+
+		\hfill\emph{(Ukraine)}
+
+	\item Let \(x_1\), \dots, \(x_{100}\) be nonnegative real numbers such that
+		\(x_i + x_{i+1} + x_{i+2} \le 1\) for all \(i = 1, \ldots, 100\) (we put
+		\(x_{101} = x_1\), \(x_{102} = x_2\)). Find the maximal possible value
+		of the sum
+		\[
+			S = \sum_{i=1}^{100} x_ix_{i+2}.
+		\]
+
+		\hfill\emph{(Russia)}
+
+	\item A sequence \(x_1\), \(x_2\), \dots{} is defined by \(x_1 = 1\) and
+		\(x_{2k} = -x_k\), \(x_{2k-1} = (-1)^{k+1}x_k\) for all \(k \ge 1\).
+		Prove that \(x_1 + x_2 + \dots + x_n \ge 0\) for all \(n \ge 1\).
+
+		\hfill\emph{(Austria)}
+
+	\item Denote by \(\mathbb{Q}^+\) the set of all positive rational numbers.
+		Determine all functions \(f\colon \mathbb{Q}^+ \to \mathbb{Q}^+\) which
+		satisfy the following equation for all \(x, y \in \mathbb{Q}^+\):
+		\[
+			f\bigl(f(x)^2y\bigr) = x^3f(xy). \tag{1}
+		\]
+
+		\hfill\emph{(Switzerland)}
+
+	\item Suppose that \(f\) and \(g\) are two functions defined on the set of
+		positive integers and taking positive integer values. Suppose also that
+		the equations \(f(g(n)) = f(n) + 1\) and \(g(f(n)) = g(n) + 1\) hold for
+		all positive integers. Prove that \(f(n) = g(n)\) for all positive
+		integer \(n\).
+
+		\hfill\emph{(Germany)}
+
+	\selitem Let \(a_1\), \dots, \(a_r\) be positive real numbers. For
+		\(n > r\), we inductively define
+		\[
+			a_n = \max_{1 \le k \le n-1} (a_k + a_{n-k}). \tag{1}
+		\]
+		Prove that there exist positive integers \(\ell \le r\) and \(N\) such
+		that \(a_n = a_{n-\ell} + a_\ell\) for all \(n \ge N\).
+
+		\hfill\emph{(Iran)}
+
+	\item Given six positive numbers \(a\), \(b\), \(c\), \(d\), \(e\), \(f\)
+		such that \(a < b < c < d < e < f\). Let \(a + c + e = S\) and
+		\(b + d + f = T\). Prove that
+		\[
+			2ST > \sqrt{3(S + T)\bigl(S(bd + bf + df) + T(ac + ae + ce)\bigr)}.
+			\tag{1}
+		\]
+
+		\hfill\emph{(South Korea)}
+\end{enumerate}
+
+\subsection{Combinatorics}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item In a concert, \(20\) singers will perform. For each singer, there is a
+		(possibly empty) set of other singers such that he wishes to perform
+		later than all the singers from that set. Can it happen that there are
+		exactly \(2010\) orders of the singers such that all their wishes are
+		satisfied?
+
+		\hfill\emph{(Austria)}
+
+	\item On some planet, there are \(2^N\) countries (\(N \ge 4\)). Each
+		country has a flag \(N\) units wide and one unit high composed of \(N\)
+		fields of size \(1 \times 1\), each field being either yellow or blue.
+		No two countries have the same flag.
+
+		We say that a set of \(N\) flags is \emph{diverse} if these flags can be
+		arranged into an \(N \times N\) square so that all \(N\) fields on its
+		main diagonal will have the same color. Determine the smallest positive
+		integer \(M\) such that among any \(M\) distinct flags, there exist
+		\(N\) flags forming a diverse set.
+
+		\hfill\emph{(Croatia)}
+
+	\item \(2500\) chess kings have to be placed on a \(100 \times 100\)
+		chessboard so that
+		\begin{enumerate}[label=(\roman*)]
+			\item no king can capture any other one (i.e.\ no two kings are
+				placed in two squares sharing a common vertex);
+			\item each row and each column contains exactly \(25\) kings.
+		\end{enumerate}
+		Find the number of such arrangements. (Two arrangements differing by
+		rotation or symmetry are supposed to be different.)
+
+		\hfill\emph{(Russia)}
+
+	\selitem Six stacks \(S_1\), \dots, \(S_6\) of coins are standing in a row.
+		In the beginning every stack contains a single coin. There are two types
+		of allowed moves:
+		\begin{enumerate}[label=\emph{Move} \arabic*:, leftmargin=*]
+			\item If stack \(S_k\) with \(1 \le k \le 5\) contains at least one
+				coin, you may remove one coin from \(S_k\) and add two coins to
+				\(S_{k+1}\).
+			\item If stack \(S_k\) with \(1 \le k \le 4\) contains at least one
+				coin, then you may remove one coin from \(S_k\) and exchange
+				stacks \(S_{k+1}\) and \(S_{k+2}\).
+		\end{enumerate}
+		Decide whether it is possible to achieve by a sequence of such moves
+		that the first five stacks are empty, whereas the sixth stack \(S_6\)
+		contains exactly \(2010^{2010^{2010}}\) coins.
+
+		\hfill\emph{(Netherlands)}
+
+	\altitem{a} Same as Problem C4, but the constant \(2010^{2010^{2010}}\)
+		is replaced by \(2010^{2010}\).
+
+		\hfill\emph{(Netherlands)}
+
+	\item \(n \ge 4\) players participated in a tennis tournament. Any two
+		players have played exactly one game, and there was no tie game. We call
+		a company of four players \emph{bad} if one player was defeated by the
+		other three players, and each of these three players won a game and lost
+		another game among themselves. Suppose that there is no bad company in
+		this tournament. Let \(w_i\) and \(\ell_i\) be respectively the number
+		of wins and losses of the \(i\)th player. Prove that
+		\[
+			\sum_{i=1}^n (w_i - \ell_i)^3 \ge 0. \tag{1}
+		\]
+
+		\hfill\emph{(South Korea)}
+
+	\item Given a positive integer \(k\) and other two integers \(b > w > 1\).
+		There are two strings of pearls, a string of \(b\) black pearls and a
+		string of \(w\) white pearls. The \emph{length} of a string is the
+		number of pearls on it.
+
+		One cuts these strings in some steps by the following rules. In each
+		step:
+		\begin{enumerate}[label=(\roman*)]
+			\item The strings are ordered by their lengths in a non-increasing
+				order. If there are some strings of equal lengths, then the
+				white ones precede the black ones. Then \(k\) first ones (if
+				they consist of more than one pearl) are chosen; if there are
+				less than \(k\) strings longer than \(1\), then one chooses all
+				of them.
+			\item Next, one cuts each chosen string into two parts differing in
+				length by at most one.
+		\end{enumerate}
+		(For instance, if there are strings of \(5\), \(4\), \(4\), \(2\) black
+		pearls, strings of \(8\), \(4\), \(3\) white pearls and \(k = 4\), then
+		the strings of \(8\) white, \(5\) black, \(4\) white and \(4\) black
+		pearls are cut into the parts \((4, 4)\), \((3, 2)\), \((2, 2)\) and
+		\((2, 2)\), respectively.)
+
+		The process stops immediately after the step when a first isolated white
+		pearl appears. Prove that at this stage, there will still exist a string
+		of at least two black pearls.
+
+		\hfill\emph{(Canada)}
+
+	\item Let \(P_1\), \dots, \(P_s\) be arithmetic progressions of integers,
+		the following conditions being satisfied:
+		\begin{enumerate}[label=(\roman*)]
+			\item each integer belongs to at least one of them;
+			\item each progression contains a number which does not belong to
+				other progressions.
+		\end{enumerate}
+		Denote by \(n\) the least common multiple of steps of these
+		progressions; let \(n = p_1^{\alpha_1} \ldots p_k^{\alpha_k}\) be its
+		prime factorization. Prove that
+		\[
+			s \ge 1 + \sum_{i=1}^k \alpha_i(p_i - 1).
+		\]
+
+		\hfill\emph{(Germany)}
+\end{enumerate}
+
+\subsection{Geometry}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Let \(ABC\) be an acute triangle with \(D\), \(E\), \(F\) the feet of
+		the altitudes lying on \(BC\), \(CA\), \(AB\) respectively. One of the
+		intersection points of the line \(EF\) and the circumcircle is \(P\).
+		The lines \(BP\) and \(DF\) meet at point \(Q\). Prove that \(AP = AQ\).
+
+		\hfill\emph{(United Kingdom)}
+
+	\selitem Point \(P\) lies inside triangle \(ABC\). Lines \(AP\), \(BP\),
+		\(CP\) meet the circumcircle of \(ABC\) again at points \(K\), \(L\),
+		\(M\), respectively. The tangent to the circumcircle at \(C\) meets line
+		\(AB\) at \(S\). Prove that \(SC = SP\) if and only if \(MK = ML\).
+
+		\hfill\emph{(Poland)}
+
+	\item Let \(A_1A_2\ldots A_n\) be a convex polygon. Point \(P\) inside this
+		polygon is chosen so that its projections \(P_1\), \dots, \(P_n\) onto
+		lines \(A_1A_2\), \dots, \(A_nA_1\) respectively lie on the sides of the
+		polygon. Prove that for arbitrary points \(X_1\), \dots, \(X_n\) on
+		sides \(A_1A_2\), \dots, \(A_nA_1\) respectively,
+		\[
+			\max\left\{\frac{X_1X_2}{P_1P_2}, \ldots,
+			\frac{X_nX_1}{P_nP_1}\right\} \ge 1.
+		\]
+
+		\hfill\emph{(Armenia)}
+
+	\selitem Let \(I\) be the incenter of a triangle \(ABC\) and \(\Gamma\) be
+		its circumcircle. Let the line \(AI\) intersect \(\Gamma\) at a point
+		\(D \ne A\). Let \(F\) and \(E\) be points on side \(BC\) and arc
+		\(BDC\) respectively such that
+		\(\angle BAF = \angle CAE < (1/2)\angle BAC\). Finally, let \(G\) be the
+		midpoint of the segment \(IF\). Prove that the lines \(DG\) and \(EI\)
+		intersect on \(\Gamma\).
+
+		\hfill\emph{(Hong Kong)}
+
+	\item Let \(ABCDE\) be a convex pentagon such that \(BC \parallel AE\),
+		\(AB = BC + AE\), and \(\angle ABC = \angle CDE\). Let \(M\) be the
+		midpoint of \(CE\), and let \(O\) be the circumcenter of triangle
+		\(BCD\). Given that \(\angle DMO = 90^\circ\), prove that
+		\(2\angle BDA = \angle CDE\).
+
+		\hfill\emph{(Ukraine)}
+
+	\item The vertices \(X\), \(Y\), \(Z\) of an equilateral triangle \(XYZ\)
+		lie respectively on the sides \(BC\), \(CA\), \(AB\) of an acute-angled
+		triangle \(ABC\). Prove that the incenter of triangle \(ABC\) lies
+		inside triangle \(XYZ\).
+
+		\hfill\emph{(Bulgaria)}
+
+	\altitem{a} The vertices \(X\), \(Y\), \(Z\) of an equilateral triangle
+		\(XYZ\) lie respectively on the sides \(BC\), \(CA\), \(AB\) of a
+		triangle \(ABC\). Prove that if the incenter of triangle \(ABC\) lies
+		outside triangle \(XYZ\), then one of the angles of triangle \(ABC\) is
+		greater than \(120^\circ\).
+
+		\hfill\emph{(Bulgaria)}
+
+	\item Three circular arcs \(\gamma_1\), \(\gamma_2\), and \(\gamma_3\)
+		connect the points \(A\) and \(C\). These arcs lie in the same
+		half-plane defined by line \(AC\) in such a way that arc \(\gamma_2\)
+		lies between the arcs \(\gamma_1\) and \(\gamma_3\). Point \(B\) lies on
+		the segment \(AC\). Let \(h_1\), \(h_2\), and \(h_3\) be three rays
+		starting at \(B\), lying in the same half-plane, \(h_2\) being between
+		\(h_1\) and \(h_3\). For \(i, j = 1, 2, 3\), denote by \(V_{ij}\) the
+		point of intersection of \(h_i\) and \(\gamma_j\) (see the Figure
+		below).
+
+		Denote by \(\widehat{V_{ij}V_{kj}}\widehat{V_{k\ell}V_{i\ell}}\) the
+		curved quadrilateral, whose sides are the segments \(V_{ij}V_{i\ell}\),
+		\(V_{kj}V_{k\ell}\) and arcs \(\widehat{V_{ij}V_{kj}}\) and
+		\(\widehat{V_{i\ell}V_{k\ell}}\). We say that this quadrilateral is
+		\emph{circumscribed} if there exists a circle touching these two
+		segments and two arcs.
+
+		Prove that if the curved quadrilaterals
+		\(\widehat{V_{11}V_{21}}\widehat{V_{22}V_{12}}\),
+		\(\widehat{V_{12}V_{22}}\widehat{V_{23}V_{13}}\),
+		\(\widehat{V_{21}V_{31}}\widehat{V_{32}V_{22}}\) are circumscribed, then
+		the curved quadrilateral
+		\(\widehat{V_{22}V_{32}}\widehat{V_{33}V_{23}}\) is circumscribed, too.
+		\begin{center}
+			\begin{tikzpicture}[x=1pt, y=1pt, font=\footnotesize]
+				\draw[line width=0.24pt] (163.99, 117.54)
+					.. controls (163.99, 103.36) and (152.5, 91.87)
+					.. (138.32, 91.87) .. controls (124.14, 91.87)
+					and (112.65, 103.36) .. (112.65, 117.54)
+					.. controls (112.65, 131.72) and (124.14, 143.21)
+					.. (138.32, 143.21) .. controls (152.5, 143.21)
+					and (163.99, 131.72) .. (163.99, 117.54) -- cycle;
+				\draw[line width=0.24pt] (137, 77.86) .. controls (137, 69.73)
+					and (130.41, 63.15) .. (122.29, 63.15)
+					.. controls (114.17, 63.15) and (107.58, 69.73)
+					.. (107.58, 77.86) .. controls (107.58, 85.98)
+					and (114.17, 92.56) .. (122.29, 92.56)
+					.. controls (130.41, 92.56) and (137, 85.98) .. (137, 77.86)
+					-- cycle;
+				\draw[line width=0.24pt] (111.42, 111.18)
+					.. controls (111.42, 98.01) and (100.75, 87.34)
+					.. (87.58, 87.34) .. controls (74.42, 87.34)
+					and (63.74, 98.01) .. (63.74, 111.18)
+					.. controls (63.74, 124.35) and (74.42, 135.02)
+					.. (87.58, 135.02) .. controls (100.75, 135.02)
+					and (111.42, 124.35) .. (111.42, 111.18) -- cycle;
+				\draw[line width=0.24pt] (106.54, 73.45)
+					.. controls (106.54, 66.02) and (100.52, 60) .. (93.09, 60)
+					.. controls (85.67, 60) and (79.65, 66.02) .. (79.65, 73.45)
+					.. controls (79.65, 80.87) and (85.67, 86.89)
+					.. (93.09, 86.89) .. controls (100.52, 86.89)
+					and (106.54, 80.87) .. (106.54, 73.45) -- cycle;
+				\draw[line width=0.47pt] (28.44, 24.19)
+					.. controls (26.74, 31.48) and (25.89, 38.94)
+					.. (25.89, 46.42) .. controls (25.89, 100.65)
+					and (69.85, 144.62) .. (124.09, 144.62)
+					.. controls (178.32, 144.62) and (222.28, 100.65)
+					.. (222.28, 46.42) .. controls (222.28, 38.94)
+					and (221.43, 31.48) .. (219.74, 24.19);
+				\draw[line width=0.47pt] (28.44, 24.19)
+					.. controls (42.39, 65.12) and (80.84, 92.63)
+					.. (124.09, 92.63) .. controls (167.33, 92.63)
+					and (205.78, 65.12) .. (219.74, 24.19);
+				\draw[line width=0.47pt] (28.43, 24.19)
+					.. controls (54.01, 49.17) and (88.34, 63.16)
+					.. (124.09, 63.16) .. controls (159.84, 63.16)
+					and (194.17, 49.17) .. (219.74, 24.19);
+				\fill (28.91, 24.19) .. controls (28.91, 23.93)
+					and (28.69, 23.72) .. (28.44, 23.72)
+					.. controls (28.17, 23.72) and (27.96, 23.93)
+					.. (27.96, 24.19) .. controls (27.96, 24.45)
+					and (28.17, 24.66) .. (28.44, 24.66)
+					.. controls (28.69, 24.66) and (28.91, 24.45)
+					.. (28.91, 24.19);
+				\draw[line width=0.24pt] (28.91, 24.19)
+					.. controls (28.91, 23.93) and (28.69, 23.72)
+					.. (28.44, 23.72) .. controls (28.17, 23.72)
+					and (27.96, 23.93) .. (27.96, 24.19)
+					.. controls (27.96, 24.45) and (28.17, 24.66)
+					.. (28.44, 24.66) .. controls (28.69, 24.66)
+					and (28.91, 24.45) .. (28.91, 24.19) -- cycle;
+				\fill (100.65, 24.19) .. controls (100.65, 23.93)
+					and (100.44, 23.72) .. (100.18, 23.72)
+					.. controls (99.92, 23.72) and (99.71, 23.93)
+					.. (99.71, 24.19) .. controls (99.71, 24.45)
+					and (99.92, 24.66) .. (100.18, 24.66)
+					.. controls (100.44, 24.66) and (100.65, 24.45)
+					.. (100.65, 24.19);
+				\draw[line width=0.24pt] (100.65, 24.19)
+					.. controls (100.65, 23.93) and (100.44, 23.72)
+					.. (100.18, 23.72) .. controls (99.92, 23.72)
+					and (99.71, 23.93) .. (99.71, 24.19)
+					.. controls (99.71, 24.45) and (99.92, 24.66)
+					.. (100.18, 24.66) .. controls (100.44, 24.66)
+					and (100.65, 24.45) .. (100.65, 24.19) -- cycle;
+				\fill (220.21, 24.19) .. controls (220.21, 23.93)
+					and (220, 23.72) .. (219.74, 23.72)
+					.. controls (219.48, 23.72) and (219.26, 23.93)
+					.. (219.26, 24.19) .. controls (219.26, 24.45)
+					and (219.48, 24.66) .. (219.74, 24.66)
+					.. controls (220, 24.66) and (220.21, 24.45)
+					.. (220.21, 24.19);
+				\draw[line width=0.24pt] (220.21, 24.19)
+					.. controls (220.21, 23.93) and (220, 23.72)
+					.. (219.74, 23.72) .. controls (219.48, 23.72)
+					and (219.26, 23.93) .. (219.26, 24.19)
+					.. controls (219.26, 24.45) and (219.48, 24.66)
+					.. (219.74, 24.66) .. controls (220, 24.66)
+					and (220.21, 24.45) .. (220.21, 24.19) -- cycle;
+				\fill (75.9, 80.16) .. controls (75.9, 79.89) and (75.69, 79.68)
+					.. (75.43, 79.68) .. controls (75.17, 79.68)
+					and (74.95, 79.89) .. (74.95, 80.16)
+					.. controls (74.95, 80.42) and (75.17, 80.63)
+					.. (75.43, 80.63) .. controls (75.69, 80.63)
+					and (75.9, 80.42) .. (75.9, 80.16);
+				\draw[line width=0.24pt] (75.9, 80.16) .. controls (75.9, 79.89)
+					and (75.69, 79.68) .. (75.43, 79.68)
+					.. controls (75.17, 79.68) and (74.95, 79.89)
+					.. (74.95, 80.16) .. controls (74.95, 80.42)
+					and (75.17, 80.63) .. (75.43, 80.63)
+					.. controls (75.69, 80.63) and (75.9, 80.42)
+					.. (75.9, 80.16) -- cycle;
+				\fill (85.88, 57.57) .. controls (85.88, 57.31)
+					and (85.67, 57.1) .. (85.41, 57.1) .. controls (85.15, 57.1)
+					and (84.94, 57.31) .. (84.94, 57.57)
+					.. controls (84.94, 57.83) and (85.15, 58.05)
+					.. (85.41, 58.05) .. controls (85.67, 58.05)
+					and (85.88, 57.83) .. (85.88, 57.57);
+				\draw[line width=0.24pt] (85.88, 57.57)
+					.. controls (85.88, 57.31) and (85.67, 57.1)
+					.. (85.41, 57.1) .. controls (85.15, 57.1)
+					and (84.94, 57.31) .. (84.94, 57.57)
+					.. controls (84.94, 57.83) and (85.15, 58.05)
+					.. (85.41, 58.05) .. controls (85.67, 58.05)
+					and (85.88, 57.83) .. (85.88, 57.57) -- cycle;
+				\fill (105.79, 61.83) .. controls (105.79, 61.56)
+					and (105.57, 61.35) .. (105.31, 61.35)
+					.. controls (105.05, 61.35) and (104.84, 61.56)
+					.. (104.84, 61.83) .. controls (104.84, 62.09)
+					and (105.05, 62.3) .. (105.31, 62.3)
+					.. controls (105.57, 62.3) and (105.79, 62.09)
+					.. (105.79, 61.83);
+				\draw[line width=0.24pt] (105.79, 61.83)
+					.. controls (105.79, 61.56) and (105.57, 61.35)
+					.. (105.31, 61.35) .. controls (105.05, 61.35)
+					and (104.84, 61.56) .. (104.84, 61.83)
+					.. controls (104.84, 62.09) and (105.05, 62.3)
+					.. (105.31, 62.3) .. controls (105.57, 62.3)
+					and (105.79, 62.09) .. (105.79, 61.83) -- cycle;
+				\fill (109.79, 91.68) .. controls (109.79, 91.42)
+					and (109.57, 91.21) .. (109.31, 91.21)
+					.. controls (109.05, 91.21) and (108.84, 91.42)
+					.. (108.84, 91.68) .. controls (108.84, 91.94)
+					and (109.05, 92.16) .. (109.31, 92.16)
+					.. controls (109.57, 92.16) and (109.79, 91.94)
+					.. (109.79, 91.68);
+				\draw[line width=0.24pt] (109.79, 91.68)
+					.. controls (109.79, 91.42) and (109.57, 91.21)
+					.. (109.31, 91.21) .. controls (109.05, 91.21)
+					and (108.84, 91.42) .. (108.84, 91.68)
+					.. controls (108.84, 91.94) and (109.05, 92.16)
+					.. (109.31, 92.16) .. controls (109.57, 92.16)
+					and (109.79, 91.94) .. (109.79, 91.68) -- cycle;
+				\fill (150.01, 89.45) .. controls (150.01, 89.19)
+					and (149.79, 88.97) .. (149.53, 88.97)
+					.. controls (149.27, 88.97) and (149.06, 89.19)
+					.. (149.06, 89.45) .. controls (149.06, 89.71)
+					and (149.27, 89.92) .. (149.53, 89.92)
+					.. controls (149.79, 89.92) and (150.01, 89.71)
+					.. (150.01, 89.45);
+				\draw[line width=0.24pt] (150.01, 89.45)
+					.. controls (150.01, 89.19) and (149.79, 88.97)
+					.. (149.53, 88.97) .. controls (149.27, 88.97)
+					and (149.06, 89.19) .. (149.06, 89.45)
+					.. controls (149.06, 89.71) and (149.27, 89.92)
+					.. (149.53, 89.92) .. controls (149.79, 89.92)
+					and (150.01, 89.71) .. (150.01, 89.45) -- cycle;
+				\fill (130.19, 63.09) .. controls (130.19, 62.82)
+					and (129.98, 62.61) .. (129.72, 62.61)
+					.. controls (129.46, 62.61) and (129.25, 62.82)
+					.. (129.25, 63.09) .. controls (129.25, 63.35)
+					and (129.46, 63.56) .. (129.72, 63.56)
+					.. controls (129.98, 63.56) and (130.19, 63.35)
+					.. (130.19, 63.09);
+				\draw[line width=0.24pt] (130.19, 63.09)
+					.. controls (130.19, 62.82) and (129.98, 62.61)
+					.. (129.72, 62.61) .. controls (129.46, 62.61)
+					and (129.25, 62.82) .. (129.25, 63.09)
+					.. controls (129.25, 63.35) and (129.46, 63.56)
+					.. (129.72, 63.56) .. controls (129.98, 63.56)
+					and (130.19, 63.35) .. (130.19, 63.09) -- cycle;
+				\fill (179.23, 128.19) .. controls (179.23, 127.92)
+					and (179.02, 127.71) .. (178.76, 127.71)
+					.. controls (178.5, 127.71) and (178.29, 127.92)
+					.. (178.29, 128.19) .. controls (178.29, 128.45)
+					and (178.5, 128.66) .. (178.76, 128.66)
+					.. controls (179.02, 128.66) and (179.23, 128.45)
+					.. (179.23, 128.19);
+				\draw[line width=0.24pt] (179.23, 128.19)
+					.. controls (179.23, 127.92) and (179.02, 127.71)
+					.. (178.76, 127.71) .. controls (178.5, 127.71)
+					and (178.29, 127.92) .. (178.29, 128.19)
+					.. controls (178.29, 128.45) and (178.5, 128.66)
+					.. (178.76, 128.66) .. controls (179.02, 128.66)
+					and (179.23, 128.45) .. (179.23, 128.19) -- cycle;
+				\fill (116.65, 144.37) .. controls (116.65, 144.11)
+					and (116.44, 143.9) .. (116.18, 143.9)
+					.. controls (115.92, 143.9) and (115.71, 144.11)
+					.. (115.71, 144.37) .. controls (115.71, 144.63)
+					and (115.92, 144.85) .. (116.18, 144.85)
+					.. controls (116.44, 144.85) and (116.65, 144.63)
+					.. (116.65, 144.37);
+				\draw[line width=0.24pt] (116.65, 144.37)
+					.. controls (116.65, 144.11) and (116.44, 143.9)
+					.. (116.18, 143.9) .. controls (115.92, 143.9)
+					and (115.71, 144.11) .. (115.71, 144.37)
+					.. controls (115.71, 144.63) and (115.92, 144.85)
+					.. (116.18, 144.85) .. controls (116.44, 144.85)
+					and (116.65, 144.63) .. (116.65, 144.37) -- cycle;
+				\fill (58.51, 119.3) .. controls (58.51, 119.04)
+					and (58.3, 118.83) .. (58.04, 118.83)
+					.. controls (57.78, 118.83) and (57.57, 119.04)
+					.. (57.57, 119.3) .. controls (57.57, 119.56)
+					and (57.78, 119.78) .. (58.04, 119.78)
+					.. controls (58.3, 119.78) and (58.51, 119.56)
+					.. (58.51, 119.3);
+				\draw[line width=0.24pt] (58.51, 119.3)
+					.. controls (58.51, 119.04) and (58.3, 118.83)
+					.. (58.04, 118.83) .. controls (57.78, 118.83)
+					and (57.57, 119.04) .. (57.57, 119.3)
+					.. controls (57.57, 119.56) and (57.78, 119.78)
+					.. (58.04, 119.78) .. controls (58.3, 119.78)
+					and (58.51, 119.56) .. (58.51, 119.3) -- cycle;
+				\draw[line width=0.47pt] (235.36, 24.09) -- (8.78, 24.19);
+				\draw[line width=0.47pt] (100.18, 24.19) -- (49.91, 137.63);
+				\draw[line width=0.47pt] (100.18, 24.19) -- (117.38, 153.03);
+				\draw[line width=0.47pt] (100.18, 24.19) -- (194.76, 149.44);
+				\node[anchor=base west, inner sep=0pt] at (19.26, 26.56) {$A$};
+				\node[anchor=base west, inner sep=0pt] at (222.96, 26.68) {$C$};
+				\node[anchor=base west, inner sep=0pt] at (88.26, 26.56) {$B$};
+				\node[anchor=base west, inner sep=0pt]
+					at (194.28, 142.42) {$h_3$};
+				\node[anchor=base west, inner sep=0pt]
+					at (118.68, 152.02) {$h_2$};
+				\node[anchor=base west, inner sep=0pt]
+					at (50.16, 139.18) {$h_1$};
+				\node[anchor=base west, inner sep=0pt]
+					at (43.62, 119.32) {$V_{13}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (183.54, 126.52) {$V_{33}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (60.48, 80.74) {$V_{12}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (76.32, 46.84) {$V_{11}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (148.86, 80.62) {$V_{32}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (110.94, 94.9) {$V_{22}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (103.02, 146.56) {$V_{23}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (106.32, 54.1) {$V_{21}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (129.96, 54.64) {$V_{31}$};
+				\node[anchor=base west, inner sep=0pt]
+					at (30.3, 70.12) {$\gamma_3$};
+				\node[anchor=base west, inner sep=0pt]
+					at (47.52, 50.32) {$\gamma_2$};
+				\node[anchor=base west, inner sep=0pt]
+					at (44.94, 32.92) {$\gamma_1$};
+				\node[anchor=base west, inner sep=0pt]
+					at (107.44, 8.26) {\normalsize Fig.~1};
+			\end{tikzpicture}
+		\end{center}
+
+		\hfill\emph{(Hungary)}
+\end{enumerate}
+
+\subsection{Number Theory}
+\begin{enumerate}[label=\arabic*., format=\bfseries, leftmargin=0pt]
+	\item Find the least positive integer \(n\) for which there exists a set
+		\(\{s_1, s_2, \ldots, s_n\}\) consisting of \(n\) distinct positive
+		integers such that
+		\[
+			\left(1 - \frac{1}{s_1}\right)\left(1
+			- \frac{1}{s_2}\right) \ldots \left(1 - \frac{1}{s_n}\right)
+			= \frac{51}{2010}.
+		\]
+
+		\hfill\emph{(Canada)}
+
+	\altitem{a} Same as Problem N1, but the constant \(51/2010\) is replaced
+		by \(42/2010\).
+
+		\hfill\emph{(Canada)}
+
+	\item Find all pairs \((m, n)\) of nonnegative integers for which
+		\[
+			m^2 + 2 \cdot 3^n = m\bigl(2^{n+1} - 1\bigr). \tag{1}
+		\]
+
+		\hfill\emph{(Australia)}
+
+	\item Find the smallest number \(n\) such that there exist polynomials
+		\(f_1\), \(f_2\), \dots, \(f_n\) with rational coefficients satisfying
+		\[
+			x^2 + 7 = f_1(x)^2 + f_2(x)^2 + \dots + f_n(x)^2.
+		\]
+
+		\hfill\emph{(Poland)}
+
+	\item Let \(a\), \(b\) be integers, and let \(P(x) = ax^3 + bx\). For any
+		positive integer \(n\) we say that the pair \((a, b)\) is
+		\(n\)-\emph{good} if \(n \mid P(m) - P(k)\) implies \(n \mid m - k\) for
+		all integers \(m\), \(k\). We say that \((a, b)\) is \emph{very good} if
+		\((a, b)\) is \(n\)-good for infinitely many positive integers \(n\).
+		\begin{enumerate}[label=(\alph*)]
+			\item Find a pair \((a, b)\) which is \(51\)-good, but not very
+				good.
+			\item Show that all \(2010\)-good pairs are very good.
+		\end{enumerate}
+
+		\hfill\emph{(Turkey)}
+
+	\selitem Let \(\mathbb{N}\) be the set of all positive integers. Find all
+		functions \(f\colon \mathbb{N} \to \mathbb{N}\) such that the number
+		\(\bigl(f(m) + n\bigr)\bigl(m + f(n)\bigr)\) is a square for all
+		\(m, n \in \mathbb{N}\).
+
+		\hfill\emph{(United States)}
+
+	\item The rows and columns of a \(2^n \times 2^n\) table are numbered from
+		\(0\) to \(2^n - 1\). The cells of the table have been colored with the
+		following property being satisfied: for each \(0 \le i, j \le 2^n - 1\),
+		the \(j\)th cell in the \(i\)th row and the \((i + j)\)th cell in the
+		\(j\)th row have the same color. (The indices of the cells in a row are
+		considered modulo \(2^n\).)
+
+		Prove that the maximal possible number of colors is \(2^n\).
+
+		\hfill\emph{(Iran)}
+\end{enumerate}
