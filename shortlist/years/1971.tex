@@ -121,14 +121,15 @@
 	\item The matrix
 		\[
 			\begin{pmatrix}
-				a_{11} & \ldots & a_{1n}\\
-				\vdots & \ldots & \vdots\\
-				a_{n1} & \ldots & a_{nn}
+				a_{11} & a_{12} & \ldots & a_{1n}\\
+				a_{21} & a_{22} & \ldots & a_{2n}\\
+				\vdots & \vdots & \ddots & \vdots\\
+				a_{n1} & a_{n2} & \ldots & a_{nn}
 			\end{pmatrix}
 		\]
 		satisfies the inequality
 		\(\sum_{j=1}^n \lvert a_{j1}x_1 + \dots + a_{jn}x_n \rvert \le M\) for
-		each choice of numbers \(x_i\) equal to \(\pm 1\). Show that
+		any \(x_i = \pm 1\). Show that
 		\[
 			\lvert a_{11} + a_{22} + \dots + a_{nn} \rvert \le M.
 		\]
@@ -146,14 +147,14 @@
 			\begin{pmatrix}
 				a_{11} & a_{12} & \ldots & a_{1n}\\
 				a_{21} & a_{22} & \cdots & a_{2n}\\
-				\vdots & \vdots & & \vdots\\
+				\vdots & \vdots & \ddots & \vdots\\
 				a_{n1} & a_{n2} & \ldots & a_{nn}
-			\end{pmatrix},
+			\end{pmatrix}
 		\]
 		with the following property: If an element \(a_{ij}\) is zero, then the
 		sum of the elements of the \(i\)th row and the \(j\)th column is greater
 		than or equal to \(n\). Prove that the sum of all the elements is
-		greater than or equal to \((1/2)n^2\).
+		greater than or equal to \(n^2/2\).
 
 		\hfill\emph{(Sweden)}
 

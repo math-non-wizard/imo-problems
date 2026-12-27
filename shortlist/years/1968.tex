@@ -20,17 +20,12 @@
 
 	\selitem Let \(a\), \(b\), \(c\) be real numbers. Prove that the system of
 		equations
-		\[
-			\left\{
-			\begin{aligned}
-				ax_1^2 + bx_1 + c &= x_2,\\
-				ax_2^2 + bx_2 + c &= x_3,\\
-				&\cdots\cdots\cdots\cdots\\
-				ax_{n-1}^2 + bx_{n-1} + c &= x_n,\\
-				ax_n^2 + bx_n + c &= x_1,
-			\end{aligned}
-			\right.
-		\]
+			\begin{align*}
+				&ax_1^2 + bx_1 + c = x_2,\\
+				&ax_2^2 + bx_2 + c = x_3,\\
+				&\vdotswithin{ax_2^2 + bx_2 + c = x_3}\\
+				&ax_n^2 + bx_n + c = x_1,
+			\end{align*}
 		has a unique real solution if and only if \((b - 1)^2 - 4ac = 0\).
 
 		\emph{Remark.} It is assumed that \(a \ne 0\).
